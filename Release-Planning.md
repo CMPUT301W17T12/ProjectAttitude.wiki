@@ -2,13 +2,26 @@
 Release plan of major use cases and user stories for project parts 4 and 5. This will be used to help track progress and completion of project requirements.
 
 **Overview:**
+* [Part 3](#part-3)
 * [Part 4](#part-4)
 * [Part 5](#part-5)
+* [Wow Factor](#wow-factor)
+
+# **Part 3**
+Due by February 27, 2017 at 4pm
+## **Address TA feedback**
+
+## **Object-Oriented Analysis and Design**
+* initial object-oriented analysis
+* Clean UML
+
+## **Unit test**
+* Write runnable unit tests, implementation of code not yet required. 
 
 # **Part 4** 
 Due by March 13, 2017 at 4pm
 
-Should support about half of all the project requirements. 
+Should support about half of all the project requirements by this time. 
 
 ## **User stories to complete:**
 
@@ -97,7 +110,7 @@ Should support about half of all the project requirements.
 # **Part 5**
 Due by April 3, 2017 at 4pm.
 
-All projects requirements should be met. 
+All projects requirements should be met by this time. 
 
 ## **User stories to complete:**
 **US 05.01.01**
@@ -139,3 +152,8 @@ All projects requirements should be met.
 **March 27 - April 3**
 * US 06.03.01
 * US 06.04.01
+
+# **Wow Factor**
+Extra specifications that go beyond the requirements of the assignment. Only if time permits and allowed by TA.
+* Tweeting of your own moods
+* Notification popup to display when people you follow make a new mood.   
