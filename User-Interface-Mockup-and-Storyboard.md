@@ -1,0 +1,1 @@
+Diagram layout of main user interface and major dialogs with one non trivial storyboard
