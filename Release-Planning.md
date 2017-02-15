@@ -1,7 +1,13 @@
 # **Release Planning**
 Release plan of major use cases and user stories for project parts 4 and 5. This will be used to help track progress and completion of project requirements.
 
-# **Part 4** (March 13, 2017 at 4pm)
+**Overview:**
+* [Part 4](#part-4)
+* [Part 5](#part-5)
+
+# **Part 4** 
+Due by March 13, 2017 at 4pm
+
 Should support about half of all the project requirements. 
 
 ## **User stories to complete:**
@@ -88,7 +94,8 @@ Should support about half of all the project requirements.
 * US 06.01.01
 * US 06.02.01
 
-# **Part 5** (April 3, 2017 at 4pm)
+# **Part 5**
+Due by April 3, 2017 at 4pm.
 
 All projects requirements should be met. 
 
