@@ -10,3 +10,5 @@ YouHue: [YouHue Info 1](https://www.pastemagazine.com/articles/2015/08/youhue-th
 
 Others: [Apps Like Twitter](http://www.imore.com/top-5-alternative-twitter-apps-iphone-ipad)
 [Mood Tracking Apps](http://psyberguide.org/expert_opinion/apps-for-bi-polar-disorder-expert-review/)
+
+Markdown cheat sheet: [Reference for making changes to wiki](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
