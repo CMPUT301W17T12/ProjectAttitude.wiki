@@ -1,0 +1,1 @@
+Detailed textual use cases of tasks for using the application
