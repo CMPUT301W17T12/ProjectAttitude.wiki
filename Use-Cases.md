@@ -1,8 +1,20 @@
 #Use Cases
+[AccountSetup](#AccountSetup)  
+[CreateMoodEvent](#CreateMoodEvent)  
+[ViewMoodEvent](#ViewMoodEvent)  
+[EditMoodEvent](#EditMoodEvent)  
+[DeleteMoodEvent](#DeleteMoodEvent)  
+[FilterMoods](#FilterMoods)  
+BELOW ARE TODOs
+[RequestFollow](#RequestFollow)  
+[AcceptFollow](#AcceptFollow)  
+[ViewMyMoodEvents](#ViewMyMoodEvents)  
+[ViewMyFollowedEvents](#ViewMyFollowedEvents)  
+[ViewMap](#ViewMap)  
 
 ***
 
-## AccountSetup
+## <a name=“AccountSetup”/>AccountSetup</a>
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -15,7 +27,7 @@
 |---|--------------------------------|
 |1|User starts program for the first time.|
 |2|User is greeted with a login page and a text field. User enters username into the text field.|
-|3|Upon success, profile is created and user is moved into the main screen.|
+|3|Upon selecting the 'finish' option, profile is created and user is moved into the main screen.|
 
 |   |Exceptions:|
 |---|--------------------------------|
@@ -25,7 +37,7 @@
 
 ***
 
-## CreateMoodEvent
+## <a name=“CreateMoodEvent”/>CreateMoodEvent</a>
 |Use Case Name       |CreateMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's follower(s)|
@@ -54,7 +66,7 @@
 
 ***
 
-## ViewMoodEvent
+## <a name=“ViewMoodEvent”/>ViewMoodEvent</a>
 |Use Case Name       |ViewMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -73,7 +85,7 @@
 
 ***
 
-## EditMoodEvent
+## <a name=“EditMoodEvent”/>EditMoodEvent</a>
 
 |Use Case Name       |EditMoodEvent|
 |--------------------|----------------------------------|
@@ -99,7 +111,7 @@
 
 ***
 
-## DeleteMoodEvent
+## <a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>
 
 |Use Case Name       |DeleteMoodEvent|
 |--------------------|----------------------------------|
@@ -122,12 +134,32 @@
 
 ***
 
+## <a name=“FilterMoods”/>FilterMoods</a>
+|Use Case Name       |FilterMoods|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Filter the mood event list based on options that the user chose.|
+|Trigger             |Sort option is selected.|
+|Preconditions       |Account created.|
+|Postconditions      |Mood event list is filtered appropriately.|
 
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|Sort option is selected via button on main screen.|
+|2|A prompt is displayed to user showing several boxes and input fields.|
+|3|User can filter by only mood events from recent week by checking the appropriate box.|
+|4|User can filter by only mood events with a particular emotional state by choosing an emotion in a field.|
+|5|User can filter by only mood events whose reason why contains a word inputted by the user via input field.|
+|6|After user is finished with the filter prompt, list is filtered according to applied filter(s).
 
+|   |Exceptions:|
+|---|--------------------------------|
+|2|If user selects the 'cancel' option in prompt, no filter is applied.
 
 
 
 Template
+## <a name=“”/></a>
 |Use Case Name       |Nothing|
 |--------------------|----------------------------------|
 |Participating Actors|User|
