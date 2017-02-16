@@ -155,5 +155,7 @@ All projects requirements should be met by this time.
 
 # **Wow Factor**
 Extra specifications that go beyond the requirements of the assignment. Only if time permits and allowed by TA.
-* Tweeting of your own moods
+* Tweeting of your own moods.
 * Notification popup to display when people you follow make a new mood.   
+* Search for users.
+* View profile of other users.
