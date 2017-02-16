@@ -6,8 +6,8 @@
 [DeleteMoodEvent](#DeleteMoodEvent)  
 [FilterMoods](#FilterMoods)  
 BELOW ARE TODOs
-[RequestFollow](#RequestFollow)  
-[AcceptFollow](#AcceptFollow)  
+[RequestUserFollow](#RequestUserFollow)  
+[RespondToFollow](#RespondToFollow)  
 [ViewMyMoodEvents](#ViewMyMoodEvents)  
 [ViewMyFollowedEvents](#ViewMyFollowedEvents)  
 [ViewMap](#ViewMap)  
@@ -155,9 +155,63 @@ BELOW ARE TODOs
 |---|--------------------------------|
 |2|If user selects the 'cancel' option in prompt, no filter is applied.
 
+***
+
+## <a name=“RequestUserFollow”/>RequestUserFollow</a>
+|Use Case Name       |RequestUserFollow|
+|--------------------|----------------------------------|
+|Participating Actors|User, Another user|
+|Goal                |Send a follow request from one user and have the other receive it.|
+|Trigger             |'Follow' option is selected.|
+|Preconditions       |Account created, profile with friend's username exists.|
+|Postconditions      |The other user receives the user's follow request.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|Follow option is available via the follower menu in the main screen's corner.|
+|2|After user selects the follow option, a prompt asks the user for the username of the user they wish to follow.|
+|3|User inputs username of the user and selects the 'send request' option.|
+|4|User receives a message saying the request was successfully sent.|
+|5|Prompt disappears and user is sent back to the main screen.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|User's username input is blank, alert user to put in a valid username.|
+|4|If username does not exist, return an error message and ask for another username.|
+
+***
+
+## <a name=“RespondToFollow”/>RespondToFollow</a>
+|Use Case Name       |RespondToFollow|
+|--------------------|----------------------------------|
+|Participating Actors|User, Requester|
+|Goal                |User accepts (responds to) follow request.|
+|Trigger             |User receives an alert/notification that they received a follow request from another user.|
+|Preconditions       |Account created, follow request exists.|
+|Postconditions      |Follow request disappears and a new follower is added.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User sees that they have a follower request through a UI change.|
+|2|User selects the follower option from the main screen and is moved into the follower menu.|
+|3|User taps on the requests option.|
+|4|Screen displays all follow requests sent to user's account. Each request is adorned with an accept and decline option.|
+|5|User selects accept option.|
+|6|Requester's username appears in the follower page.|
+|7|Requester's most recent mood appears in the following list page.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|4|If user has received more than one request from the same user, only one request is shown.
+|5|User selects decline option.|
+|5.1|The request disappears from user's screen.|
+|5.2|Requester receives a declined notification? Or Not|
 
 
 Template
+
+***
+
 ## <a name=“”/></a>
 |Use Case Name       |Nothing|
 |--------------------|----------------------------------|
