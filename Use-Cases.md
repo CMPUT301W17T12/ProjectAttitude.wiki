@@ -61,7 +61,9 @@ BELOW ARE TODOs
 |   |Exceptions:|
 |---|--------------------------------|
 |6|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
-|0|If user selects the back option, user is moved back to the main screen and no mood event is created.|
+|7|User is offline when 'create' option is selected.
+|7.1|Screen will display a symbol symbolising "offline change" on the mood event.
+|7.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.
 
 ***
 
@@ -105,6 +107,8 @@ BELOW ARE TODOs
 |   |Exceptions:|
 |---|--------------------------------|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
+|4|If user is offline, a symbol symbolising that the changes made are not reflected in the database will appear on the edited mood event.
+|4.1|Once user regains internet connection, the symbol will disappear.
 |0|If the back option is selected, user is moved back to the main screen and no edits are made.|
 |0.1|Should the back option prompt user to save changes?|
 
@@ -129,7 +133,9 @@ BELOW ARE TODOs
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If the no option is selected, prompt disappears.|
+|3.0|If the no option is selected, prompt disappears.|
+|3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.
+|3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.
 
 ***
 
@@ -206,6 +212,51 @@ BELOW ARE TODOs
 |5|User selects decline option.|
 |5.1|The request disappears from user's screen.|
 |5.2|Requester receives a declined notification? Or Not|
+
+***
+
+## <a name=“ViewMyMoodEvents”/>ViewMyMoodEvents</a>
+|Use Case Name       |ViewMyMoodEvents|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Change from viewing following history to own mood history.|
+|Trigger             |"Change views" option is selected.|
+|Preconditions       |Account created, currently viewing following emotion list.|
+|Postconditions      |Viewing own mood history.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User is currently displaying mood following list.|
+|2|User selects the "change view" option.|
+|3|User's displayed list changes to their own mood history.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|If user is offline, prompt tells user that they are offline.
+|3.1|Asks user if they want to retry connection or cancel.
+
+***
+
+## <a name=“ViewMyFollowedEvents”/>ViewMyFollowedEvents</a>
+|Use Case Name       |ViewMyFollowedEvents|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Change from viewing own mood history to mood following list.|
+|Trigger             |"Change views" option is selected.|
+|Preconditions       |Account created, currently viewing own mood history.|
+|Postconditions      |Viewing mood following list.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User is currently displaying their own mood history.|
+|2|User selects the "change view" option.|
+|3|User's displayed list changes to their mood following list.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|If user is offline, prompt tells user that they are offline.
+|3.1|Asks user if they want to retry connection or cancel.
+
 
 
 Template
