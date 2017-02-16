@@ -40,7 +40,9 @@
 |2|User fills in the date/time; date is default to current date|
 |3|User chooses a emotion in the emotional state field.|
 |4|User (optionally) writes a trigger in the trigger field.|
-|5|User (optionally) writes a situation in the social situation field.|
+|5|User (optionally) chooses a situation in the social situation field.|
+|6|User (optionally) writes or attaches photo as a reason in the reason field.|
+|7|User (optionally) attaches their current location by clicking on a checkbox.|
 |6|User selects the 'create' option.|
 |7|User is moved back to the main screen where the event can now be seen.|
 |8|User's followers (if any) can now view the mood event on their devices.|
@@ -64,9 +66,38 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|Mood event is viewed by either tapping on it in the list or selecting the 'view' option from holding down the mood event.|
-|2|User can view the mood event's details, including time, emotional state, trigger and social situation if it exists.|
+|2|User can view the mood event's details including time, emotional state, etc.|
 |3|After the user is finished viewing the mood event, the edit/view/back button is selected.|
 |4|User moves out of the view mood event screen to another screen.|
+
+***
+
+## EditMoodEvent
+
+|Use Case Name       |EditMoodEvent|
+|--------------------|----------------------------------|
+|Participating Actors|User, User's followers|
+|Goal                |Edits a mood event and updates the database accordingly.|
+|Trigger             |Mood Event's edit option is selected.|
+|Preconditions       |Account created and mood event already exists.|
+|Postconditions      |Mood event is changed locally and in the database.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User enters a screen to edit the mood event by either by tapping an edit option while viewing the mood event or selecting the edit option after holding down the mood event.|
+|2|User can edit or add details to mood event via input fields. Refer to CreateMoodEvent use case for more detail.|
+|3|User selects the 'finish' option after finished with their edits.|
+|4|User is sent back to the main display with the mood event edited.|
+|5|User's followers (if any) receive the edits made to the mood event.
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|If emotion field is empty, alert the user and do not go to step 4.|
+
+***
+
+## DeleteMoodEvent
+
 
 Template
 |Use Case Name       |Nothing|
