@@ -5,7 +5,6 @@
 [EditMoodEvent](#EditMoodEvent)  
 [DeleteMoodEvent](#DeleteMoodEvent)  
 [FilterMoods](#FilterMoods)  
-BELOW ARE TODOs
 [RequestUserFollow](#RequestUserFollow)  
 [RespondToFollow](#RespondToFollow)  
 [ViewMyMoodEvents](#ViewMyMoodEvents)  
@@ -257,6 +256,28 @@ BELOW ARE TODOs
 |3|If user is offline, prompt tells user that they are offline.
 |3.1|Asks user if they want to retry connection or cancel.
 
+***
+
+## <a name=“ViewMap”/>ViewMap</a>
+|Use Case Name       |ViewMap|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Allow user to view map based on filter settings and/or own mood history or following mood list.|
+|Trigger             |'Map' option is selected.|
+|Preconditions       |Account created, mood events with attached map location exist in list.|
+|Postconditions      |None.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User presses 'map' option from main screen.|
+|2|User is shown a map that displays mood event's location. A pin with a bubble on top points to the mood event's location, and the pin is colored based on its emotion.|
+|3|User may filter map by a 5km distance from current location by selecting a filter option on the side.|
+|4|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|1|If user does not have any map locations attached to mood events, user is prompted with a message telling them so. User remains on main screen.|
+|3|If no mood event with map locations appear in a 5km distance, display nothing.|
 
 
 Template
