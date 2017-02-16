@@ -50,6 +50,7 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |6|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
+|0|If user selects the back option, user is moved back to the main screen and no mood event is created.|
 
 ***
 
@@ -93,10 +94,37 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
+|0|If the back option is selected, user is moved back to the main screen and no edits are made.|
+|0.1|Should the back option prompt user to save changes?|
 
 ***
 
 ## DeleteMoodEvent
+
+|Use Case Name       |DeleteMoodEvent|
+|--------------------|----------------------------------|
+|Participating Actors|User, User's followers|
+|Goal                |Deletes the mood event on the database.|
+|Trigger             |Delete option is selected on mood event.|
+|Preconditions       |Account created, mood exists.|
+|Postconditions      |Mood event is deleted from existence.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|Delete option is selected either by holding down the mood event and tapping its corresponding button or tapping the delete option while viewing the mood event.|
+|2|A prompt is given to the user asking if they are sure they want to delete the mood event.|
+|3|If the yes option is selected, mood event is deleted on user's mood history.|
+|4|User's followers (if any) lose the mood event from their mood history.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|If the no option is selected, prompt disappears.|
+
+***
+
+
+
+
 
 
 Template
