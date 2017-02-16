@@ -28,7 +28,7 @@
 ## CreateMoodEvent
 |Use Case Name       |CreateMoodEvent|
 |--------------------|----------------------------------|
-|Participating Actors|User|
+|Participating Actors|User, User's follower(s)|
 |Goal                |Write mood event to database and local mood history.|
 |Trigger             |Add option is selected from the main screen.|
 |Preconditions       |Has an account|
@@ -43,10 +43,30 @@
 |5|User (optionally) writes a situation in the social situation field.|
 |6|User selects the 'create' option.|
 |7|User is moved back to the main screen where the event can now be seen.|
+|8|User's followers (if any) can now view the mood event on their devices.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|6|Missing an emotion. Alerts the user to the missing field.|
+|6|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
+
+***
+
+## ViewMoodEvent
+|Use Case Name       |ViewMoodEvent|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Display the details of a mood event.|
+|Trigger             |Mood event in list is selected.|
+|Preconditions       |Account created, mood event exists|
+|Postconditions      |None.|
+|Exceptions          |None (yet).|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|Mood event is viewed by either tapping on it in the list or selecting the 'view' option from holding down the mood event.|
+|2|User can view the mood event's details, including time, emotional state, trigger and social situation if it exists.|
+|3|After the user is finished viewing the mood event, the edit/view/back button is selected.|
+|4|User moves out of the view mood event screen to another screen.|
 
 Template
 |Use Case Name       |Nothing|
