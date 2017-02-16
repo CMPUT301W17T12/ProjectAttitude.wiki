@@ -13,8 +13,7 @@ BELOW ARE TODOs
 [ViewMap](#ViewMap)  
 
 ***
-
-## <a name=“AccountSetup”/>AccountSetup</a>
+##<a name=“AccountSetup”/>AccountSetup</a>:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -37,7 +36,7 @@ BELOW ARE TODOs
 
 ***
 
-## <a name=“CreateMoodEvent”/>CreateMoodEvent</a>
+##<a name=“CreateMoodEvent”/>CreateMoodEvent</a>:
 |Use Case Name       |CreateMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's follower(s)|
@@ -66,7 +65,7 @@ BELOW ARE TODOs
 
 ***
 
-## <a name=“ViewMoodEvent”/>ViewMoodEvent</a>
+##<a name=“ViewMoodEvent”/>ViewMoodEvent</a>:
 |Use Case Name       |ViewMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -85,7 +84,7 @@ BELOW ARE TODOs
 
 ***
 
-## <a name=“EditMoodEvent”/>EditMoodEvent</a>
+##<a name=“EditMoodEvent”/>EditMoodEvent</a>:
 
 |Use Case Name       |EditMoodEvent|
 |--------------------|----------------------------------|
@@ -111,7 +110,7 @@ BELOW ARE TODOs
 
 ***
 
-## <a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>
+##<a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>:
 
 |Use Case Name       |DeleteMoodEvent|
 |--------------------|----------------------------------|
@@ -134,7 +133,7 @@ BELOW ARE TODOs
 
 ***
 
-## <a name=“FilterMoods”/>FilterMoods</a>
+##<a name=“FilterMoods”/>FilterMoods</a>:
 |Use Case Name       |FilterMoods|
 |--------------------|----------------------------------|
 |Participating Actors|User|
