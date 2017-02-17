@@ -51,9 +51,9 @@
 |5|User (optionally) chooses a situation in the social situation field.|
 |6|User (optionally) writes or attaches photo as a reason in the reason field.|
 |7|User (optionally) attaches their current location by clicking on a checkbox.|
-|6|User selects the 'create' option.|
-|7|User is moved back to the main screen where the event can now be seen.|
-|8|User's followers (if any) can now view the mood event on their devices.|
+|8|User selects the 'create' option.|
+|9|User is moved back to the main screen where the event can now be seen.|
+|10|User's followers (if any) can now view the mood event on their devices.|
 
 |   |Exceptions:|
 |---|--------------------------------|
@@ -254,27 +254,3 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |1|If user does not have any map locations attached to mood events, user is prompted with a message telling them so. User remains on main screen.|
-
-Template
-
-## <a name=“”/></a>
-|Use Case Name       |Nothing|
-|--------------------|----------------------------------|
-|Participating Actors|User|
-|Goal                ||
-|Trigger             ||
-|Preconditions       ||
-|Postconditions      ||
-
-|   |Basic Flow:|
-|---|--------------------------------|
-|1||
-|2||
-|3||
-|4||
-
-|   |Exceptions:|
-|---|--------------------------------|
-|2||
-|2.1||
-|2.2||
