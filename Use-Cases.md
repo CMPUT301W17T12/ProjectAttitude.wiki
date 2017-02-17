@@ -1,4 +1,4 @@
-#Use Cases
+#[Use Cases](#account_setup)
 [AccountSetup](#account_setup)  
 [CreateMoodEvent](#CreateMoodEvent)  
 [ViewMoodEvent](#ViewMoodEvent)  
