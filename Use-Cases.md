@@ -1,5 +1,5 @@
 #Use Cases
-[AccountSetup](#AccountSetup)  
+[AccountSetup](#account_setup)  
 [CreateMoodEvent](#CreateMoodEvent)  
 [ViewMoodEvent](#ViewMoodEvent)  
 [EditMoodEvent](#EditMoodEvent)  
@@ -12,7 +12,7 @@
 [ViewMap](#ViewMap)  
 
 ***
-##<a name=“AccountSetup”/>AccountSetup</a>:
+##<a name=“account_setup”/>AccountSetup</a>:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
