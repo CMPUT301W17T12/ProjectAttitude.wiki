@@ -6,7 +6,6 @@
 
 **Online:** When a User is connected to any network used by the Application.
 
-
 **Profile:** A set of data supplied by a user that portrays themselves within the application.
 
 **Account:** An arrangement by which a user is given personalized access to the application, typically by entering a username and password.
@@ -17,7 +16,7 @@
 
 **Friend:** When a set of two users mutually follow each other.
 
-**Login:** A certified check with a username to gain access to one's User Account.
+**Login:** A certified check with a username and password to gain access to one's User Account.
 
 **Username:** A unique identifier for the user
 
@@ -25,7 +24,7 @@
 
 **Main Screen:** The view that is displayed to the user when opening the app/after login. Acts as a hub to the other screens.
 
-**Login Screen:** The view that is displayed either the first time the app is opened or when the user logs out. Contains fields for the username.
+**Login Screen:** The view that is displayed either the first time the app is opened or when the user logs out. Contains fields for the username and password.
 
 **Geo-location:** The representation of a physical geographic location as represented by latitude and longitude coordinates.
 
