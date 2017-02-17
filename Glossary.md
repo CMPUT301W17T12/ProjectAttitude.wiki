@@ -17,7 +17,7 @@
 
 **Friend:** When a set of two users mutually follow each other.
 
-**Login:** A certified check with a username and password to gain access to one's User Account.
+**Login:** A certified check with a username to gain access to one's User Account.
 
 **Username:** A unique identifier for the user
 
@@ -25,7 +25,7 @@
 
 **Main Screen:** The view that is displayed to the user when opening the app/after login. Acts as a hub to the other screens.
 
-**Login Screen:** The view that is displayed either the first time the app is opened or when the user logs out. Contains fields for the username and password.
+**Login Screen:** The view that is displayed either the first time the app is opened or when the user logs out. Contains fields for the username.
 
 **Geo-location:** The representation of a physical geographic location as represented by latitude and longitude coordinates.
 
