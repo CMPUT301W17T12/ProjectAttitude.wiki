@@ -14,3 +14,6 @@ Here the user will be able to see their location as well as a series of recent m
 
 ##Profile Screen
 This page shows the most recent moods of the selected individual. A list of their recent moods will be available as well as options to sort and filter their list for the user's view. The user will be able to press back and this will return them back to the previous screen. The profile will also have a follow button allowing the user to add the selected individual to their list of followed people
+
+#StoryBoard and Mockup
+In Docs folder [Mockup](https://github.com/CMPUT301W17T12/ProjectAttitude/blob/master/doc/mockup.pdf) [Storyboard](https://github.com/CMPUT301W17T12/ProjectAttitude/blob/master/doc/storyboard.pdf)
