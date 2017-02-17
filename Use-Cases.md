@@ -11,7 +11,7 @@
 [ViewMyFollowedEvents](#ViewMyFollowedEvents)  
 [ViewMap](#ViewMap)  
 
-***
+
 ##AccountSetup<a name=“account_setup”/></a>:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
@@ -32,8 +32,6 @@
 |2|Username is not unique|
 |2.1|If phone was used to originally create the username, allow entry.|
 |2.2|If phone was not used to originally create the username, prompt user to use another username.|
-
-***
 
 ##<a name=“CreateMoodEvent”/>CreateMoodEvent</a>:
 |Use Case Name       |CreateMoodEvent|
