@@ -80,10 +80,10 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|6|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
-|7|User is offline when 'create' option is selected.
-|7.1|Screen will display a symbol symbolising "offline change" on the mood event.
-|7.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.
+|3|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
+|9|User is offline when 'create' option is selected.
+|9.1|Screen will display a symbol symbolising "offline change" on the mood event.
+|9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.
 
 ##<a name=“ViewMoodEvent”/>ViewMoodEvent</a>:
 |Use Case Name       |ViewMoodEvent|
@@ -115,17 +115,17 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User enters a screen to edit the mood event by either by tapping an edit option while viewing the mood event or selecting the edit option after holding down the mood event.|
-|2|User can edit or add details to mood event via input fields. Refer to CreateMoodEvent use case for more detail.|
-|3|User selects the 'finish' option after finished with their edits.|
+|2|User can edit or add details to mood event via input fields. Refer to CreateMoodEvent use case for more details.|
+|3|User selects the 'finish' option after they are finished with their edits.|
 |4|User is sent back to the main display with the mood event edited.|
 |5|User's followers (if any) receive the edits made to the mood event.
 
 |   |Exceptions:|
 |---|--------------------------------|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
-|4|If user is offline, a symbol symbolising that the changes made are not reflected in the database will appear on the edited mood event.
+|4|If user is offline, a symbol symbolizing that it's an offline change will appear on the edited mood event.
 |4.1|Once user regains internet connection, the symbol will disappear.
-|0|If the back option is selected, user is moved back to the main screen and no edits are made.|
+|0|If the back option is selected, user is moved back to the main screen and no edits are saved.|
 
 ##<a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>:
 
@@ -162,15 +162,18 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|Sort option is selected via button on main screen.|
-|2|A prompt is displayed to user showing several boxes and input fields.|
-|3|User can filter by only mood events from recent week by checking the appropriate box.|
-|4|User can filter by only mood events with a particular emotional state by choosing an emotion in a field.|
-|5|User can filter by only mood events whose reason why contains a word inputted by the user via input field.|
-|6|After user is finished with the filter prompt, list is filtered according to applied filter(s).
+|2|A menu is displayed to user showing several options.|
+|3|User can filter by only mood events from recent week by selecting the appropriate option. User can verify if filter is on by a floating checkmark.|
+|4|User can filter by only mood events with a particular emotional state by choosing an emotion in a field. User can verify if filter is on by a floating checkmark.|
+|5|User can filter by only mood events whose reason why contains a word inputted by the user by selecting the option.|
+|6|A prompt is given to the user with an input field after option is selected. User types in words to filter.
+|7|After user is finished with the filter prompt, list is filtered according to applied filter(s).
 
 |   |Exceptions:|
 |---|--------------------------------|
-|2|If user selects the 'cancel' option in prompt, no filter is applied.
+|3|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark has disappeared afterwards.
+|4|If filter is already applied, selecting the same filter will remove the filter just like in exception 3.
+|5|If filter is already applied, simply removing the words in the input field will remove the filter.
 
 ## <a name=“RequestUserFollow”/>RequestUserFollow</a>
 |Use Case Name       |RequestUserFollow|
@@ -185,12 +188,13 @@
 |---|--------------------------------|
 |1|While user is in map screen, the user can click on any pin to access the mood event.|
 |2|User taps on a mood event. They are moved into a view mood screen.|
-|3|User selects the request follow option in the mood screen.|
-|4|User receives a message saying the request was successfully sent.|
+|3|User may view the mood event's creator profile from a 'profile' option.|
+|4|After user is moved into the profile screen, they may send a follow request by selecting the 'follow' option.
+|5|User receives a message saying the request was successfully sent.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|4|If user is not currently online, user receives a message that request failed to send.|
+|5|If user is not currently online, user receives a message that request failed to send.|
 
 ## <a name=“RespondToFollow”/>RespondToFollow</a>
 |Use Case Name       |RespondToFollow|
