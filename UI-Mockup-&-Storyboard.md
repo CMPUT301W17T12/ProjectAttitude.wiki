@@ -1,4 +1,4 @@
-Diagram layout of main user interface and major dialogs with one non trivial storyboard
+Diagram layout of main user interface and major dialog with one non trivial storyboard:
 
 #The Storyboard Task
 A new user creating a username and checking the map page for the most recent moods from all participants within 5km. The user will select one of those participants, and open up their profile, finally requesting to be a follower.
@@ -13,7 +13,7 @@ There will be a text field where the user can enter their username. When clickin
 Here the user can see a list of their moods which will be empty. In the top right corner is an options menu that will expand with additional options. One of the options will be a map that when selected will bring the user to a map screen which is selected for this storyboard.
 
 ##Map Screen
-Here the user will be able to see their location as well as a series of recent mood events from participants within 5km. A back button will feature in the top left corner that allows the user to return to the Personal Moods Page.A sort button will appear in the top right corner that will allow the user to filter from their mood list, their following list and all participants. In this storyboard, the user filters by all participants, showing several different mood events nearby and then selects one, taking them to the profile page.
+Here the user will be able to see their location as well as a series of recent mood events from participants within 5km. A back button will feature in the top left corner that allows the user to return to the Personal Moods Page. A sort button will appear in the top right corner that will allow the user to filter from their mood list, their following list and all participants. In this storyboard, the user filters by all participants, showing several different mood events nearby and then selects one, opening up a pop-up giving more information. Selecting it again will take the user to the profile page.
 
 ##Profile Screen
-This page shows the most recent moods of the selected individual. A list of their recent views will be available as well as options to sort the list. The user will be able to press back and this will return them back to the Map Screen.
+This page shows the most recent moods of the selected individual. A list of their recent moods will be available as well as options to sort their list for the user's view. The user will be able to press back and this will return them back to the previous screen, the Map Screen.
