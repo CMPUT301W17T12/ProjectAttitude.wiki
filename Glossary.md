@@ -31,4 +31,8 @@
 
 **Mood Event:** An update posted by the user which includes the date, time, emotional state, and optionally geo-location, trigger, explanation, photograph, and social situation.
 
+**Trigger:** The particular event that created or 'triggered' a mood event or emotional state.
+
+**Social Situation:** The situation in which a mood event was triggered. Can be Alone, With someone else, with two to several people, or a crowd.
+
 **Mood History:** A list of mood events, which can be filtered and sorted by the user.
