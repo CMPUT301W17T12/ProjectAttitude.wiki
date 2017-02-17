@@ -12,8 +12,7 @@
 [ViewMap](#ViewMap)  
 
 ***
-##AccountSetup<a name=“account_setup”/></a>
-Im cool
+##AccountSetup<a name=“account_setup”/></a>:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
