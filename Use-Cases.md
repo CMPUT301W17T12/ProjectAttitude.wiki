@@ -62,8 +62,6 @@
 |7.1|Screen will display a symbol symbolising "offline change" on the mood event.
 |7.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.
 
-***
-
 ##<a name=“ViewMoodEvent”/>ViewMoodEvent</a>:
 |Use Case Name       |ViewMoodEvent|
 |--------------------|----------------------------------|
@@ -80,8 +78,6 @@
 |2|User can view the mood event's details including time, emotional state, etc.|
 |3|After the user is finished viewing the mood event, the edit/view/back button is selected.|
 |4|User moves out of the view mood event screen to another screen.|
-
-***
 
 ##<a name=“EditMoodEvent”/>EditMoodEvent</a>:
 
@@ -107,9 +103,6 @@
 |4|If user is offline, a symbol symbolising that the changes made are not reflected in the database will appear on the edited mood event.
 |4.1|Once user regains internet connection, the symbol will disappear.
 |0|If the back option is selected, user is moved back to the main screen and no edits are made.|
-|0.1|Should the back option prompt user to save changes?|
-
-***
 
 ##<a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>:
 
@@ -134,8 +127,6 @@
 |3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.
 |3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.
 
-***
-
 ##<a name=“FilterMoods”/>FilterMoods</a>:
 |Use Case Name       |FilterMoods|
 |--------------------|----------------------------------|
@@ -158,31 +149,25 @@
 |---|--------------------------------|
 |2|If user selects the 'cancel' option in prompt, no filter is applied.
 
-***
-
 ## <a name=“RequestUserFollow”/>RequestUserFollow</a>
 |Use Case Name       |RequestUserFollow|
 |--------------------|----------------------------------|
 |Participating Actors|User, Another user|
 |Goal                |Send a follow request from one user and have the other receive it.|
-|Trigger             |'Follow' option is selected.|
+|Trigger             |In map screen.|
 |Preconditions       |Account created, profile with friend's username exists.|
 |Postconditions      |The other user receives the user's follow request.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|Follow option is available via the follower menu in the main screen's corner.|
-|2|After user selects the follow option, a prompt asks the user for the username of the user they wish to follow.|
-|3|User inputs username of the user and selects the 'send request' option.|
+|1|While user is in map screen, the user can click on any pin to access the mood event.|
+|2|User taps on a mood event. They are moved into a view mood screen.|
+|3|User selects the request follow option in the mood screen.|
 |4|User receives a message saying the request was successfully sent.|
-|5|Prompt disappears and user is sent back to the main screen.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|User's username input is blank, alert user to put in a valid username.|
-|4|If username does not exist, return an error message and ask for another username.|
-
-***
+|4|If user is not currently online, user receives a message that request failed to send.|
 
 ## <a name=“RespondToFollow”/>RespondToFollow</a>
 |Use Case Name       |RespondToFollow|
@@ -200,17 +185,15 @@
 |3|User taps on the requests option.|
 |4|Screen displays all follow requests sent to user's account. Each request is adorned with an accept and decline option.|
 |5|User selects accept option.|
-|6|Requester's username appears in the follower page.|
-|7|Requester's most recent mood appears in the following list page.|
+|6|Request disappears.|
+|7|Requester receives the user's most recent mood events.
 
 |   |Exceptions:|
 |---|--------------------------------|
 |4|If user has received more than one request from the same user, only one request is shown.
 |5|User selects decline option.|
 |5.1|The request disappears from user's screen.|
-|5.2|Requester receives a declined notification? Or Not|
-
-***
+|5.2|Requester receives a declined notification|
 
 ## <a name=“ViewMyMoodEvents”/>ViewMyMoodEvents</a>
 |Use Case Name       |ViewMyMoodEvents|
@@ -232,8 +215,6 @@
 |3|If user is offline, prompt tells user that they are offline.
 |3.1|Asks user if they want to retry connection or cancel.
 
-***
-
 ## <a name=“ViewMyFollowedEvents”/>ViewMyFollowedEvents</a>
 |Use Case Name       |ViewMyFollowedEvents|
 |--------------------|----------------------------------|
@@ -254,8 +235,6 @@
 |3|If user is offline, prompt tells user that they are offline.
 |3.1|Asks user if they want to retry connection or cancel.
 
-***
-
 ## <a name=“ViewMap”/>ViewMap</a>
 |Use Case Name       |ViewMap|
 |--------------------|----------------------------------|
@@ -268,19 +247,15 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User presses 'map' option from main screen.|
-|2|User is shown a map that displays mood event's location. A pin with a bubble on top points to the mood event's location, and the pin is colored based on its emotion.|
+|2|User is shown a map that displays mood event's location. A pin with a bubble on top points to the mood event's location, and the bubble is colored based on which emotion it is.|
 |3|User may filter map by a 5km distance from current location by selecting a filter option on the side.|
 |4|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
 
 |   |Exceptions:|
 |---|--------------------------------|
 |1|If user does not have any map locations attached to mood events, user is prompted with a message telling them so. User remains on main screen.|
-|3|If no mood event with map locations appear in a 5km distance, display nothing.|
-
 
 Template
-
-***
 
 ## <a name=“”/></a>
 |Use Case Name       |Nothing|
