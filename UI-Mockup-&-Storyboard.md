@@ -4,7 +4,7 @@ Diagram layout of main user interface and major dialog with one non trivial stor
 A new user creating a username and checking the map page for the most recent moods from all participants within 5km. The user will select one of those participants, and open up their profile, finally requesting to be a follower.
 
 ##Login Page
-Here the user will be able to login with their username if they've already made an account or will be able to create a new account. "Login" will allow the user to enter their username. The back button will exit out of the app. Pressing "New User" will allow the user to create a new account for their phone. In this storyboard, the user presses "New User".
+Here the user will be able to login with their username if they've already made an account or will be able to create a new account. "Login" will allow the user to enter their username. Pressing "New User" will allow the user to create a new account for their phone. In this storyboard, the user presses "New User".
 
 ##New User Page
 There will be a text field where the user can enter their username. When clicking confirm, the app will check if that username is available and return an error if not, otherwise it will continue to the "Primary Moods Page". The user is also able to press back to return to the Login page. In this storyboard, the user enters their desired username, and the app returns that it is not taken, taking them to the "Personal Moods Page".
