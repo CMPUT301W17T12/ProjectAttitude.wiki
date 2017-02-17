@@ -1,5 +1,6 @@
 #[Use Cases](#account_setup)
 [AccountSetup](#account_setup)  
+[Login](#Login)  
 [CreateMoodEvent](#CreateMoodEvent)  
 [ViewMoodEvent](#ViewMoodEvent)  
 [EditMoodEvent](#EditMoodEvent)  
@@ -17,21 +18,43 @@
 |--------------------|----------------------------------|
 |Participating Actors|User|
 |Goal                |Setup a profile for the user with an unique username.|
-|Trigger             |User opens app for the first time.|
+|Trigger             |User opens app.|
 |Preconditions       |None|
 |Postconditions      |Create a profile and store it in a database.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User starts program for the first time.|
-|2|User is greeted with a login page and a text field. User enters username into the text field.|
-|3|Upon selecting the 'finish' option, profile is created and user is moved into the main screen.|
+|2|User is greeted with a login page and a text field. User selects the 'new user' button.|
+|3|User puts in a unique username into given text field.
+|4|Upon selecting the 'finish' option, profile is created and user is moved into the main screen.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|2|Username is not unique|
-|2.1|If phone was used to originally create the username, allow entry.|
-|2.2|If phone was not used to originally create the username, prompt user to use another username.|
+|3|Username is not unique|
+|3.1|If phone was used to originally create the username, allow entry.|
+|3.2|If phone was not used to originally create the username, prompt user to use another username.|
+
+##Login<a name=“Login”/></a>:
+|Use Case Name       |Login|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Log into a profile.|
+|Trigger             |User opens app.|
+|Preconditions       |User's account exists|
+|Postconditions      |User is logged in and moved to the main screen.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User starts program.|
+|2|User is greeted with a login page and a text field. User enters their username into the text field.|
+|3|Upon selecting the 'login' option and correct username, user is moved into the main screen.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|Username is not correct.|
+|3.1|Tell user that their username was incorrect and to try again.|
+|3.2|User does not move to the main screen until username is valid.|
 
 ##<a name=“CreateMoodEvent”/>CreateMoodEvent</a>:
 |Use Case Name       |CreateMoodEvent|
