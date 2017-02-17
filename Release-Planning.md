@@ -23,6 +23,15 @@ Due by March 13, 2017 at 4pm
 
 Should support about half of all the project requirements by this time. 
 
+## **Use cases to complete:**
+1. AccountSetup
+2. CreateMoodEvent
+3. ViewMoodEvent
+4. EditMoodEvent
+5. DeleteMoodEvent
+6. FilterMoods
+7. ViewMap
+
 ## **User stories to complete:**
 
 **US 01.01.01**
@@ -111,6 +120,12 @@ Should support about half of all the project requirements by this time.
 Due by April 3, 2017 at 4pm.
 
 All projects requirements should be met by this time. 
+
+## **Use cases to complete:**
+1. RequestUserFollow
+2. RespondToFollow
+3. ViewMyMoodEvents
+4. ViewMyFollowedEvents
 
 ## **User stories to complete:**
 **US 05.01.01**
