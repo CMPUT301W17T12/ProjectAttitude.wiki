@@ -92,7 +92,7 @@ Should support about half of all the project requirements by this time.
 
 ## Release plan for part 4:
 
-**February 23 - February 30**
+**February 23 - February 27**
 * US 01.01.01
 * US 01.04.01
 * US 01.05.01
@@ -100,7 +100,7 @@ Should support about half of all the project requirements by this time.
 * US 03.01.01
 * US 07.01.01
 
-**February 30 - March 6**
+**February 28 - March 6**
 * US 01.02.01
 * US 01.03.01
 * US 02.04.01
