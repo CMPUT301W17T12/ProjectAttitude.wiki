@@ -10,13 +10,23 @@ Release plan of major use cases and user stories for project parts 4 and 5. This
 # **Part 3**
 Due by February 27, 2017 at 4pm
 ## **Address TA feedback**
+###Feedback received late
+* Requirements Specification
+  * Not all preconditions are present, e.g. map won’t work without internet.
+  * Not all exceptions are present, e.g. internet connection is lost.
+  * There is also size limit for images.
+* User Interface Mockup and Storyboard
+  * Add descriptions to mockup and storyboard
+  * Add profile editing page and ability to add images
+* Release Planning
+  * ~~Included several separate sub-tasks. This will help you to better estimate work required.~~
 
 ## **Object-Oriented Analysis and Design**
-* initial object-oriented analysis
-* Clean UML
+* ~~initial object-oriented analysis~~
+* ~~Clean UML~~
 
 ## **Unit test**
-* Write runnable unit tests, implementation of code not yet required. 
+* ~~Write runnable unit tests, implementation of code not yet required.~~
 
 # **Part 4** 
 Due by March 13, 2017 at 4pm
@@ -147,10 +157,11 @@ All projects requirements should be met by this time.
 ## **Use cases to complete:**
 1. RequestUserFollow
   * Must be online and map viewable to request follows
-  * Most up to date synced information if all users and information
+  * Most up to date synced information of all users and information
 2. RespondToFollow
   * Requesting followers must work beforehand
   * Must be online to receive and respond to follow requests
+  * Queue requests from other users when offline, so that when online you can receieve all the requests
 3. ViewMyMoodEvents
   * Must be online
 4. ViewMyFollowedEvents
