@@ -25,12 +25,22 @@ Should support about half of all the project requirements by this time.
 
 ## **Use cases to complete:**
 1. AccountSetup
-2. CreateMoodEvent
-3. ViewMoodEvent
-4. EditMoodEvent
-5. DeleteMoodEvent
-6. FilterMoods
-7. ViewMap
+  * Setup a profile for the user with an unique username that connects to that specific device only
+  * Syncing
+2. Login
+  * Verify user exists on that specific phone
+  * Syncing
+3. CreateMoodEvent
+  * Create all input fields: date, emotional state, trigger, situation, photo, location checkbox
+  * Error check the mandatory fields date, emotional state
+  * Update view of added Mood in the main screen
+  * Syncing
+4. ViewMoodEvent
+  * View all available details of mood after longclick from the main screen
+5. EditMoodEvent
+6. DeleteMoodEvent
+7. FilterMoods
+8. ViewMap
 
 ## **User stories to complete:**
 
