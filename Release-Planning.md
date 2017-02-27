@@ -10,14 +10,13 @@ Release plan of major use cases and user stories for project parts 4 and 5. This
 # **Part 3**
 Due by February 27, 2017 at 4pm
 ## **Address TA feedback**
-###Feedback received late
 * Requirements Specification
-  * Not all preconditions are present, e.g. map won’t work without internet.
-  * Not all exceptions are present, e.g. internet connection is lost.
-  * There is also size limit for images.
+  * ~~Not all preconditions are present, e.g. map won’t work without internet.~~
+  * ~~Not all exceptions are present, e.g. internet connection is lost.~~
+  * ~~There is also size limit for images.~~
 * User Interface Mockup and Storyboard
-  * Add descriptions to mockup and storyboard
-  * Add profile editing page and ability to add images
+  * ~~Add descriptions to mockup and storyboard~~
+  * ~~Add profile editing page and ability to add images~~
 * Release Planning
   * ~~Included several separate sub-tasks. This will help you to better estimate work required.~~
 
