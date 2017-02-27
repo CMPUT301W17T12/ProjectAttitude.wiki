@@ -26,7 +26,7 @@
 |---|--------------------------------|
 |1|User starts program for the first time.|
 |2|User is greeted with a login page and a text field. User selects the 'new user' button.|
-|3|User puts in a unique username into given text field.
+|3|User puts in a unique username into given text field.|
 |4|Upon selecting the 'finish' option, profile is created and user is moved into the main screen.|
 
 |   |Exceptions:|
@@ -34,7 +34,7 @@
 |3|Username is not unique|
 |3.1|If phone was used to originally create the username, allow entry.|
 |3.2|If phone was not used to originally create the username, prompt user to use another username.|
-|4| If user is offline during account setup, they will be prompted to go online to complete setup.|
+|4|If user is offline during account setup, they will be prompted to go online to complete setup.|
 
 ##Login<a name=“Login”/></a>:
 |Use Case Name       |Login|
@@ -53,9 +53,10 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|Username is not correct.|
-|3.1|Tell user that their username was incorrect and to try again.|
-|3.2|User does not move to the main screen until username is valid.|
+|3|Username is not correct and/or not connected to internet.|
+|3.1|If user is incorrect, tell user that their username was incorrect.|
+|3.2|If user is not connected to the internet, prompt user to connect to internet.|
+|3.3|For both cases, do not move to the main screen until both requirements are satisfied.|
 
 ##<a name=“CreateMoodEvent”/>CreateMoodEvent</a>:
 |Use Case Name       |CreateMoodEvent|
@@ -82,9 +83,11 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |3|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
-|9|User is offline when 'create' option is selected.
-|9.1|Screen will display a symbol symbolising "offline change" on the mood event.
-|9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.
+|6|User's photo size exceeds the limit. Prompt user to decrease their photo size and do not attach to mood.|
+|7|User must be connected to internet to attach map. Prompt user if they try to do so without internet connection.|
+|9|User is offline when 'create' option is selected.|
+|9.1|Screen will display a symbol symbolising "offline change" on the mood event.|
+|9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.|
 
 ##<a name=“ViewMoodEvent”/>ViewMoodEvent</a>:
 |Use Case Name       |ViewMoodEvent|
@@ -119,10 +122,13 @@
 |2|User can edit or add details to mood event via input fields. Refer to CreateMoodEvent use case for more details.|
 |3|User selects the 'finish' option after they are finished with their edits.|
 |4|User is sent back to the main display with the mood event edited.|
-|5|User's followers (if any) receive the edits made to the mood event.
+|5|User's followers (if any) receive the edits made to the mood event.|
 
 |   |Exceptions:|
 |---|--------------------------------|
+|2|User adds photo over size limit or adds location without internet connection.|
+|2.1|User attaches photo that exceeds size limit. Warn user and do not change/edit photo.|
+|2.2|User tries to set mood location without internet connection. Warn user and do not edit mood's location.|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
 |4|If user is offline, a symbol symbolizing that it's an offline change will appear on the edited mood event.
 |4.1|Once user regains internet connection, the symbol will disappear.
@@ -195,7 +201,8 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|5|If user is not currently online, user receives a message that request failed to send.|
+|3|If user is not currently online, user receives a message that says "profile failed to show."|
+|5|If user is not currently online, user receives a message that says "request failed to send."|
 
 ## <a name=“RespondToFollow”/>RespondToFollow</a>
 |Use Case Name       |RespondToFollow|
@@ -240,8 +247,8 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If user is offline, prompt tells user that they are offline.
-|3.1|Asks user if they want to retry connection or cancel.
+|3|If user is offline, prompt tells user that they are offline.|
+|3.1|Do not change displayed list until user regains internet connection|
 
 ## <a name=“ViewMyFollowedEvents”/>ViewMyFollowedEvents</a>
 |Use Case Name       |ViewMyFollowedEvents|
@@ -261,7 +268,7 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |3|If user is offline, prompt tells user that they are offline.
-|3.1|Asks user if they want to retry connection or cancel.
+|3.1|Do not change displayed list until user regains internet connection|
 
 ## <a name=“ViewMap”/>ViewMap</a>
 |Use Case Name       |ViewMap|
@@ -281,4 +288,6 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|1|If user does not have any map locations attached to mood events, user is prompted with a message telling them so. User remains on main screen.|
+|1|User has no internet connection.|
+|1.1|If user does not have internet connection, warn user that they have no internet.|\
+|1.2|Do not move to map screen until condition satisfied.|
