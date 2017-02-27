@@ -85,6 +85,7 @@
 |3|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
 |6|User's photo size exceeds the limit. Prompt user to decrease their photo size and do not attach to mood.|
 |7|User must be connected to internet to attach map. Prompt user if they try to do so without internet connection.|
+|8|If one of the required fields are empty, prompt user to go back and fix them. Do not move to step 9.|
 |9|User is offline when 'create' option is selected.|
 |9.1|Screen will display a symbol symbolising "offline change" on the mood event.|
 |9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.|
@@ -130,8 +131,8 @@
 |2.1|User attaches photo that exceeds size limit. Warn user and do not change/edit photo.|
 |2.2|User tries to set mood location without internet connection. Warn user and do not edit mood's location.|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
-|4|If user is offline, a symbol symbolizing that it's an offline change will appear on the edited mood event.
-|4.1|Once user regains internet connection, the symbol will disappear.
+|4|If user is offline, a symbol symbolizing that it's an offline change will appear on the edited mood event.|
+|4.1|Once user regains internet connection, the symbol will disappear.|
 |0|If the back option is selected, user is moved back to the main screen and no edits are saved.|
 
 ##<a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>:
@@ -154,8 +155,8 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |3.0|If the no option is selected, prompt disappears.|
-|3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.
-|3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.
+|3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.|
+|3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.|
 
 ##<a name=“FilterMoods”/>FilterMoods</a>:
 |Use Case Name       |FilterMoods|
@@ -173,14 +174,14 @@
 |3|User can filter by only mood events from recent week by selecting the appropriate option. User can verify if filter is on by a floating checkmark.|
 |4|User can filter by only mood events with a particular emotional state by choosing an emotion in a field. User can verify if filter is on by a floating checkmark.|
 |5|User can filter by only mood events whose reason why contains a word inputted by the user by selecting the option.|
-|6|A prompt is given to the user with an input field after option is selected. User types in words to filter.
-|7|After user is finished with the filter prompt, list is filtered according to applied filter(s).
+|6|A prompt is given to the user with an input field after option is selected. User types in words to filter.|
+|7|After user is finished with the filter prompt, list is filtered according to applied filter(s).|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark has disappeared afterwards.
-|4|If filter is already applied, selecting the same filter will remove the filter just like in exception 3.
-|5|If filter is already applied, simply removing the words in the input field will remove the filter.
+|3|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark has disappeared afterwards.|
+|4|If filter is already applied, selecting the same filter will remove the filter just like in exception 3.|
+|5|If filter is already applied, simply removing the words in the input field will remove the filter.|
 
 ## <a name=“RequestUserFollow”/>RequestUserFollow</a>
 |Use Case Name       |RequestUserFollow|
@@ -196,7 +197,7 @@
 |1|While user is in map screen, the user can click on any pin to access the mood event.|
 |2|User taps on a mood event. They are moved into a view mood screen.|
 |3|User may view the mood event's creator profile from a 'profile' option.|
-|4|After user is moved into the profile screen, they may send a follow request by selecting the 'follow' option.
+|4|After user is moved into the profile screen, they may send a follow request by selecting the 'follow' option.|
 |5|User receives a message saying the request was successfully sent.|
 
 |   |Exceptions:|
@@ -221,11 +222,11 @@
 |4|Screen displays all follow requests sent to user's account. Each request is adorned with an accept and decline option.|
 |5|User selects accept option.|
 |6|Request disappears.|
-|7|Requester receives the user's most recent mood events.
+|7|Requester receives the user's most recent mood events.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|4|If user has received more than one request from the same user, only one request is shown.
+|4|If user has received more than one request from the same user, only one request is shown.|
 |5|User selects decline option.|
 |5.1|The request disappears from user's screen.|
 |5.2|Requester receives a declined notification|
@@ -268,7 +269,7 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If user is offline, prompt tells user that they are offline.
+|3|If user is offline, prompt tells user that they are offline.|
 |3.1|Do not change displayed list until user regains internet connection|
 
 ## <a name=“ViewMap”/>ViewMap</a>
