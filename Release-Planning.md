@@ -51,10 +51,9 @@ Should support about half of all the project requirements by this time.
   * Array adapter for accessing moods to delete from the main screen listview and updating view
   * Store local changes if offline and manage to Sync once online
 7. FilterMoods
-  * All moods must be stored and be accessible
   * Moods must be up to date with most recent local changes
 8. ViewMap (Partial, only current users information to display)
-  * Moods must be up to date with most recent local changes so locations can be placed onto map
+  * Moods must be up to date with most recent local changes so locations can be placed onto map, only if geo location is specified in the mood creation event
 
 ## **User stories to complete:**
 
