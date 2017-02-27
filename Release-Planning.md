@@ -35,34 +35,55 @@ Should support about half of all the project requirements by this time.
 
 ## **Use cases to complete:**
 1. AccountSetup
+  * US 03.01.01
   * Syncing account to database
   * Keep track of unique usernames
-  * User can only access account from phone it was created on
   * Allowing 1 phone to allow multiple users
 2. Login
   * Syncing user to their data
-  * Check that the phone corresponds to that specific users creation phone
+  * User can only access account from phone it was created on
 3. CreateMoodEvent
+  * US 01.01.01
+  * US 01.02.01
+  * US 02.01.01
+  * US 02.02.01
+  * US 02.03.01
+  * US 02.04.01
+  * US 06.01.01
+  * US 07.01.01
   * Syncing, update database with new moods
   * Store local changes if offline and manage to Sync once online
   * Array adapter for updating the main screen listview
   * If user selects geo location, ask user for permission to access gps to get their current location if it is turned off. 
 4. ViewMoodEvent
+  * US 01.03.01
+  * US 01.04.01
   * Relies on having already created Moods
   * Syncing, have most up to date moods
   * Array adapter for accessing moods to view from the main screen listview
 5. EditMoodEvent
+  * US 01.04.01
+  * US 01.05.01
+  * US 07.01.01
   * Syncing, most up to date information of a mood
   * Array adapter for accessing moods to edit from the main screen listview and updating view
   * Relies on having already created Moods
   * Store local changes if offline and manage to Sync once online
 6. DeleteMoodEvent
+  * US 01.06.01
+  * US 07.01.01
   * Relies on having already created Moods
   * Array adapter for accessing moods to delete from the main screen listview and updating view
   * Store local changes if offline and manage to Sync once online
 7. FilterMoods
+  * US 04.01.01
+  * US 04.02.01
+  * US 04.03.01
+  * US 04.04.01
+  * US 06.02.01
   * Moods must be up to date with most recent local changes
 8. ViewMap (Partial, only current users information to display)
+  * US 06.02.01
   * Moods must be up to date with most recent local changes so locations can be placed onto map, only if geo location is specified in the mood creation event
 
 ## **User stories to complete:**
@@ -156,18 +177,32 @@ All projects requirements should be met by this time.
 
 ## **Use cases to complete:**
 1. RequestUserFollow
+  * US 05.01.01
   * Must be online and map viewable to request follows
   * Most up to date synced information of all users and information
 2. RespondToFollow
+  * US 05.02.01
   * Requesting followers must work beforehand
   * Must be online to receive and respond to follow requests
-  * Queue requests from other users when offline, so that when online you can receieve all the requests
+  * Queue requests from other users when offline, so that when online you can receive all the requests
 3. ViewMyMoodEvents
-  * Must be online
+  * US 01.01.01
+  * US 01.03.01
+  * US 04.01.01
+  * US 04.03.01
+  * US 04.04.01
+  * Will display all user events when filtered or displayed
 4. ViewMyFollowedEvents
+  * US 05.03.01
+  * US 05.04.01
+  * US 05.05.01
+  * US 05.06.01
+  * US 06.03.01
   * Must be online
   * Synced with most up to date information
 5. ViewMap (full, view other users information)
+  * US 06.03.01
+  * US 06.04.01
   * Must be online to view other peoples mood locations.
   * Must be online to filter through other people mood locations.
   * Syncing with most up to date information from all users
