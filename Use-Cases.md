@@ -34,6 +34,7 @@
 |3|Username is not unique|
 |3.1|If phone was used to originally create the username, allow entry.|
 |3.2|If phone was not used to originally create the username, prompt user to use another username.|
+|4| If user is offline during account, they will be prompted to go online to complete setup.|
 
 ##Login<a name=“Login”/></a>:
 |Use Case Name       |Login|
