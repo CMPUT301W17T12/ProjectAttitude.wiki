@@ -36,7 +36,7 @@ Should support about half of all the project requirements by this time.
   * Syncing, update database with new moods
   * Store local changes if offline and manage to Sync once online
   * Array adapter for updating the main screen listview
-  * If user selects geolocation makring ask user for permisson to access gps to get their current location if it is turned off. 
+  * If user selects geo location, ask user for permission to access gps to get their current location if it is turned off. 
 4. ViewMoodEvent
   * Relies on having already created Moods
   * Syncing, have most up to date moods
