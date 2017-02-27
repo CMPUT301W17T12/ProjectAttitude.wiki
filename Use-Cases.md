@@ -229,6 +229,7 @@
 |5|User selects decline option.|
 |5.1|The request disappears from user's screen.|
 |5.2|Requester receives a declined notification|
+|5.3|User selects an option but does not have internet connection. Prompt user to regain internet connection.|
 
 ## <a name=“ViewMyMoodEvents”/>ViewMyMoodEvents</a>
 |Use Case Name       |ViewMyMoodEvents|
