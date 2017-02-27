@@ -25,15 +25,36 @@ Should support about half of all the project requirements by this time.
 
 ## **Use cases to complete:**
 1. AccountSetup
-  * Syncing must be completed with this portion
-  * Database to keep track of unique usernames
+  * Syncing account to database
+  * Keep track of unique usernames
+  * User can only access account from phone it was created on
+  * Allowing 1 phone to allow multiple users
 2. Login
+  * Syncing user to their data
+  * Check that the phone corresponds to that specific users creation phone
 3. CreateMoodEvent
+  * Syncing, update database with new moods
+  * Store local changes if offline and manage to Sync once online
+  * Array adapter for updating the main screen listview
+  * Ask user for permisson to access gps to get their current location
 4. ViewMoodEvent
+  * Relies on having already created Moods
+  * Syncing, have most up to date moods
+  * Array adapter for accessing moods to view from the main screen listview
 5. EditMoodEvent
+  * Syncing, most up to date information of a mood
+  * Array adapter for accessing moods to edit from the main screen listview and updating view
+  * Relies on having already created Moods
+  * Store local changes if offline and manage to Sync once online
 6. DeleteMoodEvent
+  * Relies on having already created Moods
+  * Array adapter for accessing moods to delete from the main screen listview and updating view
+  * Store local changes if offline and manage to Sync once online
 7. FilterMoods
-8. ViewMap
+  * All moods must be stored and be accessible
+  * Moods must be up to date with most recent local changes
+8. ViewMap (Partial, only current users information to display)
+  * Moods must be up to date with most recent local changes so locations can be placed onto map
 
 ## **User stories to complete:**
 
@@ -126,9 +147,20 @@ All projects requirements should be met by this time.
 
 ## **Use cases to complete:**
 1. RequestUserFollow
+  * Must be online and map viewable to request follows
+  * Most up to date synced information if all users and information
 2. RespondToFollow
+  * Requesting followers must work beforehand
+  * Must be online to receive and respond to follow requests
 3. ViewMyMoodEvents
+  * Must be online
 4. ViewMyFollowedEvents
+  * Must be online
+  * Synced with most up to date information
+5. ViewMap (full, view other users information)
+  * Must be online to view other peoples mood locations.
+  * Must be online to filter through other people mood locations.
+  * Syncing with most up to date information from all users
 
 ## **User stories to complete:**
 **US 05.01.01**
