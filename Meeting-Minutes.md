@@ -12,3 +12,9 @@
 * Discussed how UML, Unit Tests are going.
 * Plan what requirements to include in intial UMLand unit tests
 * Future completion dates and what to do
+
+**2/28/2017**
+* In class. Everyone present.
+* Commit more often
+* Complete reviews
+* Include photo editing for mockup
