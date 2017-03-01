@@ -12,3 +12,11 @@ Others: [Apps Like Twitter](http://www.imore.com/top-5-alternative-twitter-apps-
 [Mood Tracking Apps](http://psyberguide.org/expert_opinion/apps-for-bi-polar-disorder-expert-review/)
 
 Markdown cheat sheet: [Reference for making changes to wiki](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+Firebase:
+[Authenticating accounts](https://firebase.google.com/docs/auth/?utm_source=studio)
+[Rules for allowing users to access DB](https://firebase.google.com/docs/auth/?utm_source=studio)
+[View what is in the DB](https://console.firebase.google.com/project/projectattitude-e5fff/database/data)
+[Useful tutorial of how to use Firebase](https://www.sitepoint.com/creating-a-cloud-backend-for-your-android-app-using-firebase/)
+[Reading and writing to DB](https://firebase.google.com/docs/database/android/read-and-write#get_a_databasereference)
+[Saving data in DB](https://firebase.google.com/docs/database/admin/save-data)
