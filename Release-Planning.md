@@ -33,15 +33,15 @@ Due by March 13, 2017 at 4pm
 Should support about half of all the project requirements by this time. 
 
 ## **Use cases to complete:**
-1. **AccountSetup**
+1. ### **AccountSetup**
   * US 03.01.01
   * Syncing account to database
   * Keep track of unique usernames
   * Allowing 1 phone to allow multiple users
-2. **Login**
+2. ### **Login**
   * Syncing user to their data
   * User can only access account from phone it was created on
-3. **CreateMoodEvent**
+3. ### **CreateMoodEvent**
   * US 01.01.01
   * US 01.02.01
   * US 02.01.01
@@ -54,13 +54,13 @@ Should support about half of all the project requirements by this time.
   * Store local changes if offline and manage to Sync once online
   * Array adapter for updating the main screen listview
   * If user selects geo location, ask user for permission to access gps to get their current location if it is turned off. 
-4. **ViewMoodEvent**
+4. ### **ViewMoodEvent**
   * US 01.03.01
   * US 01.04.01
   * Relies on having already created Moods
   * Syncing, have most up to date moods
   * Array adapter for accessing moods to view from the main screen listview
-5. **EditMoodEvent**
+5. ### **EditMoodEvent**
   * US 01.04.01
   * US 01.05.01
   * US 07.01.01
@@ -68,13 +68,13 @@ Should support about half of all the project requirements by this time.
   * Array adapter for accessing moods to edit from the main screen listview and updating view
   * Relies on having already created Moods
   * Store local changes if offline and manage to Sync once online
-6. **DeleteMoodEvent**
+6. ### **DeleteMoodEvent**
   * US 01.06.01
   * US 07.01.01
   * Relies on having already created Moods
   * Array adapter for accessing moods to delete from the main screen listview and updating view
   * Store local changes if offline and manage to Sync once online
-7. **FilterMoods**
+7. ### **FilterMoods**
   * US 04.01.01
   * US 04.02.01
   * US 04.03.01
