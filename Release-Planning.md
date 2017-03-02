@@ -38,9 +38,11 @@ Should support about half of all the project requirements by this time.
   * Syncing account to database
   * Keep track of unique usernames
   * Allowing 1 phone to allow multiple users
+
 ### 2. **Login**
   * Syncing user to their data
   * User can only access account from phone it was created on
+
 ### 3.**CreateMoodEvent**
   * [US 01.01.01](#us-010101)
   * [US 01.02.01](#us-010201)
@@ -54,12 +56,14 @@ Should support about half of all the project requirements by this time.
   * Store local changes if offline and manage to Sync once online
   * Array adapter for updating the main screen listview
   * If user selects geo location, ask user for permission to access gps to get their current location if it is turned off. 
+
 ### 4. **ViewMoodEvent**
   * [US 01.03.01](#us-010301)
   * [US 01.04.01](#us-010401)
   * Relies on having already created Moods
   * Syncing, have most up to date moods
   * Array adapter for accessing moods to view from the main screen listview
+
 ### 5. **EditMoodEvent**
   * [US 01.04.01](#us-010401)
   * [US 01.05.01](#us-010501)
@@ -68,12 +72,14 @@ Should support about half of all the project requirements by this time.
   * Array adapter for accessing moods to edit from the main screen listview and updating view
   * Relies on having already created Moods
   * Store local changes if offline and manage to Sync once online
+
 ### 6. **DeleteMoodEvent**
   * [US 01.06.01](#us-010601)
   * [US 07.01.01](#us-070101)
   * Relies on having already created Moods
   * Array adapter for accessing moods to delete from the main screen listview and updating view
   * Store local changes if offline and manage to Sync once online
+
 ### 7. **FilterMoods**
   * [US 04.01.01](#us-040101)
   * [US 04.02.01](#us-040201)
@@ -81,6 +87,7 @@ Should support about half of all the project requirements by this time.
   * [US 04.04.01](#us-040401)
   * [US 06.02.01](#us-060201)
   * Moods must be up to date with most recent local changes
+
 ### 8. **ViewMap (Partial, only current users information to display)**
   * [US 06.02.01](#us-060201)
   * Moods must be up to date with most recent local changes so locations can be placed onto map, only if geo location is specified in the mood creation event
