@@ -34,7 +34,7 @@ Should support about half of all the project requirements by this time.
 
 ## **Use cases to complete:**
 ### 1. **AccountSetup**
-  * US 03.01.01
+  * [US 03.01.01](#us-030101)
   * Syncing account to database
   * Keep track of unique usernames
   * Allowing 1 phone to allow multiple users
