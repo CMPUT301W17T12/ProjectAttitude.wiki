@@ -42,7 +42,7 @@ Should support about half of all the project requirements by this time.
   * Syncing user to their data
   * User can only access account from phone it was created on
 ### 3.**CreateMoodEvent**
-  * US 01.01.01
+  * [US 01.01.01](#US-01.01.01)
   * US 01.02.01
   * US 02.01.01
   * US 02.02.01
