@@ -18,3 +18,12 @@
 * Commit more often
 * Complete reviews
 * Include photo editing for mockup
+
+**3/2/2017**
+* Discuss previous weeks work
+* Clear up MVC design problems
+* Creating issues to follow on github
+* Create folder for adapters
+* Everyone learn elastic search over the weekend
+* Complete group review before everyone leaves
+* Breaking Issues into jobs
