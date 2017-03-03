@@ -25,3 +25,5 @@ Firebase:
 [Reading and writing to DB](https://firebase.google.com/docs/database/android/read-and-write#get_a_databasereference)
 
 [Saving data in DB](https://firebase.google.com/docs/database/admin/save-data)
+
+[Information for Using Spinners](https://www.mkyong.com/android/android-spinner-drop-down-list-example/)
