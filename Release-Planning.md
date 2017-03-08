@@ -161,7 +161,7 @@ Should support about half of all the project requirements by this time.
 * US 07.01.01
 
 **February 28 - March 6**
-* US 01.02.01
+* ~~US 01.02.01~~ - Vuk
 * US 01.03.01
 * ~~US 02.04.01~~ - Chris
 * US 02.01.01
