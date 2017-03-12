@@ -260,3 +260,4 @@ Extra specifications that go beyond the requirements of the assignment. Only if 
 * Notification popup to display when people you follow make a new mood.   
 * Search for users.
 * View profile of other users.
+* Upload photos from phones photo roll
