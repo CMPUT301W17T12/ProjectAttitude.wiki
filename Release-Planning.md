@@ -169,10 +169,10 @@ Should support about half of all the project requirements by this time.
 * ~~US 02.03.01~~ - Vuk
 
 **March 6 - March 13**
-* US 04.01.01
-* US 04.02.01
-* US 04.03.01
-* US 04.04.01
+* ~~US 04.01.01~~ - Henry
+* US 04.02.01 - Push to projet part 5
+* ~~US 04.03.01~~ - Henry
+* ~~US 04.04.01~~ - Henry
 * US 06.01.01 - Push to project part 5 deadline
 * US 06.02.01 - Push to project part 5 deadline
 
