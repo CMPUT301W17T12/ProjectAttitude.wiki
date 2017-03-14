@@ -170,7 +170,7 @@ Should support about half of all the project requirements by this time.
 
 **March 6 - March 13**
 * ~~US 04.01.01~~ - Henry
-* US 04.02.01 - Push to project part 5 deadline
+* ~~US 04.02.01~~ - Henry
 * ~~US 04.03.01~~ - Henry
 * ~~US 04.04.01~~ - Henry
 * US 06.01.01 - Push to project part 5 deadline
