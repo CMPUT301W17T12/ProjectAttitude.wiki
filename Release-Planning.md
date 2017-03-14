@@ -158,11 +158,11 @@ Should support about half of all the project requirements by this time.
 * ~~US 01.05.01~~ - Chris
 * ~~US 01.06.01~~ - Chris
 * ~~US 03.01.01~~ - Fred
-* ~~US 07.01.01~~ -Vuk and Henry
+* ~~US 07.01.01~~ - Vuk and Henry and Fred
 
 **February 28 - March 6**
 * ~~US 01.02.01~~ - Vuk
-* ~~US 01.03.01~~ Vuk and Chris (Colors to differentiate) Fred (Emoticons)
+* ~~US 01.03.01~~ - Vuk and Chris (Colors to differentiate) Fred (Emoticons)
 * ~~US 02.04.01~~ - Chris
 * ~~US 02.01.01~~ - Vuk
 * ~~US 02.02.01~~ - Vuk
