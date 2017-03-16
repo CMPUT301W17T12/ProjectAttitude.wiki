@@ -27,3 +27,16 @@
 * Everyone learn elastic search over the weekend
 * Complete group review before everyone leaves
 * Breaking Issues into jobs
+
+**3/16/2017**
+* All members attended 
+* Displayed and discussed new UI design
+* Discussed how to do maps
+* Discussed restructuring database and all of its related methods
+* Discussed profile design (following, following list)
+* Restructuring filtering based on database
+* Assigned roles to members:
+* profile - chris, boris
+* maps (markers, maybe onclick) - frederic
+* database - henry, vuk
+* Meeting adjourned as members discuss UI layout for new functionalities
