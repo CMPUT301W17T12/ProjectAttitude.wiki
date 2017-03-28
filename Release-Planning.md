@@ -261,3 +261,5 @@ Extra specifications that go beyond the requirements of the assignment. Only if 
 * Search for users.
 * View profile of other users.
 * Upload photos from phones photo roll
+* Legend for markers on maps
+* Exporting user moods to CSV file
