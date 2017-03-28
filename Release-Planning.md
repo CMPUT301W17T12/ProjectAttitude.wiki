@@ -174,7 +174,7 @@ Should support about half of all the project requirements by this time.
 * ~~US 04.03.01~~ - Henry
 * ~~US 04.04.01~~ - Henry
 * ~~US 06.01.01~~ - Vuk
-* US 06.02.01 - Push to project part 5 deadline
+* ~~US 06.02.01~~ - Vuk, Fred, Boris
 
 # **Part 5**
 Due by April 3, 2017 at 4pm.
