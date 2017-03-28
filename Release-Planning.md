@@ -158,7 +158,7 @@ Should support about half of all the project requirements by this time.
 * ~~US 01.05.01~~ - Chris
 * ~~US 01.06.01~~ - Chris
 * ~~US 03.01.01~~ - Fred
-* ~~US 07.01.01~~ - Vuk and Henry and Fred and Boris
+* ~~US 07.01.01~~ - Vuk and Henry
 
 **February 28 - March 6**
 * ~~US 01.02.01~~ - Vuk
@@ -174,7 +174,7 @@ Should support about half of all the project requirements by this time.
 * ~~US 04.03.01~~ - Henry
 * ~~US 04.04.01~~ - Henry
 * ~~US 06.01.01~~ - Vuk
-* ~~US 06.02.01~~ - Vuk, Fred, Boris
+* ~~US 06.02.01~~ - Vuk, Fred, Boris, Henry
 
 # **Part 5**
 Due by April 3, 2017 at 4pm.
