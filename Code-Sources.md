@@ -1,3 +1,5 @@
+All code taken was used under free use
+
 Android List Spinner:  
     Taken from: 
     https://www.mkyong.com/android/android-spinner-drop-down-list-example/  
