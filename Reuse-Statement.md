@@ -18,6 +18,7 @@ https://trinitytuts.com/pass-data-from-broadcast-receiver-to-activity-without-re
 Click on UI: 
 Taken from:
 http://stackoverflow.com/questions/17207366/creating-a-menu-after-a-long-click-event-on-a-list-view  
+http://codetheory.in/android-pick-select-image-from-gallery-with-intents/  
 On 2/5/17 
 
 Colors for UI:  
