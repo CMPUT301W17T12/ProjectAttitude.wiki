@@ -1,4 +1,4 @@
-All code taken was used under free use
+All code taken with permission from their sources
 
 Android List Spinner:  
     Taken from: 
