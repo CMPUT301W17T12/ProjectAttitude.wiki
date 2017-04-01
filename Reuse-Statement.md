@@ -26,6 +26,11 @@ Taken from:
 http://stackoverflow.com/questions/23090019/fastest-formula-to-get-hue-from-rgb  
 On 04/01/17 
 
+Sorting UI:  
+Taken from:
+http://stackoverflow.com/questions/2839137/how-to-use-comparator-in-java-to-sort  
+On: 3/6/2017
+
 Maps:  
 Taken from:  
 http://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android  
