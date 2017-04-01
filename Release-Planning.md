@@ -251,7 +251,7 @@ All projects requirements should be met by this time.
 * US 05.06.01
 
 **March 27 - April 3**
-* US 06.03.01
+* ~~US 06.03.01~~ - Vuk
 * US 06.04.01
 
 # **Wow Factor**
