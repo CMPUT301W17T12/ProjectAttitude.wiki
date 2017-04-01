@@ -12,6 +12,13 @@ GPS Tracker:
 Connectivity:  
     Taken from:
     http://stackoverflow.com/questions/5474089/how-to-check-currently-internet-connection-is-available-or-not-in-android  
-    On 04/01/17
+https://trinitytuts.com/pass-data-from-broadcast-receiver-to-activity-without-reopening-activity/  
+    On 04/01/17  
+
+UI: 
+Taken from:
+http://stackoverflow.com/questions/17207366/creating-a-menu-after-a-long-click-event-on-a-list-view  
+On 2/5/2017
+
 
 
