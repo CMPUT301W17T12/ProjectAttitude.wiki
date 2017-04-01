@@ -241,18 +241,18 @@ All projects requirements should be met by this time.
 ## Release plan for part 5:
 
 **March 13 - March 20**
-* US 05.01.01
-* US 05.02.01
+* ~~US 05.01.01~~ - Henry, Boris
+* ~~US 05.02.01~~ - Henry, Chris
 
 **March 20 - March 27**
-* US 05.03.01
-* US 05.04.01
-* US 05.05.01
-* US 05.06.01
+* ~~US 05.03.01~~ - Chris, Boris, Henry
+* ~~US 05.04.01~~ - Henry
+* ~~US 05.05.01~~ - Henry
+* ~~US 05.06.01~~ - Henry
 
 **March 27 - April 3**
 * ~~US 06.03.01~~ - Vuk
-* US 06.04.01
+* ~~US 06.04.01~~ - Boris, Vuk
 
 # **Wow Factor**
 Extra specifications that go beyond the requirements of the assignment. Only if time permits and allowed by TA.
