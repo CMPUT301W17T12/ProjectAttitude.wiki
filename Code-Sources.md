@@ -45,5 +45,10 @@ Taken from:
 http://stackoverflow.com/questions/64036/how-do-you-make-a-deep-copy-of-an-object-in-java  
 On 03/09/17
 
+Twitter Integration:  
+Taken from:
+https://docs.fabric.io/android/twitter/installation.html#twitter-kit-login  
+On 04/01/17
+
 
 
