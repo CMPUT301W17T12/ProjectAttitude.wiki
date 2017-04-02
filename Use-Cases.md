@@ -36,7 +36,7 @@
 |3.2|If phone was not used to originally create the username, prompt user to use another username.|
 |4|If user is offline during account setup, they will be prompted to go online to complete setup.|
 
-##Login<a name=“Login”/></a>:
+# **Login**:
 |Use Case Name       |Login|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -58,7 +58,7 @@
 |3.2|If user is not connected to the internet, prompt user to connect to internet.|
 |3.3|For both cases, do not move to the main screen until both requirements are satisfied.|
 
-##<a name=“CreateMoodEvent”/>CreateMoodEvent</a>:
+# **CreateMoodEvent**:
 |Use Case Name       |CreateMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's follower(s)|
@@ -90,7 +90,7 @@
 |9.1|Screen will display a symbol symbolising "offline change" on the mood event.|
 |9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.|
 
-##<a name=“ViewMoodEvent”/>ViewMoodEvent</a>:
+# **ViewMoodEvent**:
 |Use Case Name       |ViewMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -107,7 +107,7 @@
 |3|After the user is finished viewing the mood event, the edit/view/back button is selected.|
 |4|User moves out of the view mood event screen to another screen.|
 
-##<a name=“EditMoodEvent”/>EditMoodEvent</a>:
+# **EditMoodEvent**:
 
 |Use Case Name       |EditMoodEvent|
 |--------------------|----------------------------------|
@@ -135,7 +135,7 @@
 |4.1|Once user regains internet connection, the symbol will disappear.|
 |0|If the back option is selected, user is moved back to the main screen and no edits are saved.|
 
-##<a name=“DeleteMoodEvent”/>DeleteMoodEvent</a>:
+# **DeleteMoodEvent**:
 
 |Use Case Name       |DeleteMoodEvent|
 |--------------------|----------------------------------|
@@ -158,7 +158,7 @@
 |3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.|
 |3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.|
 
-##<a name=“FilterMoods”/>FilterMoods</a>:
+# **FilterMoods**:
 |Use Case Name       |FilterMoods|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -183,7 +183,7 @@
 |4|If filter is already applied, selecting the same filter will remove the filter just like in exception 3.|
 |5|If filter is already applied, simply removing the words in the input field will remove the filter.|
 
-## <a name=“RequestUserFollow”/>RequestUserFollow</a>
+# **RequestUserFollow**:
 |Use Case Name       |RequestUserFollow|
 |--------------------|----------------------------------|
 |Participating Actors|User, Another user|
@@ -205,7 +205,7 @@
 |3|If user is not currently online, user receives a message that says "profile failed to show."|
 |5|If user is not currently online, user receives a message that says "request failed to send."|
 
-## <a name=“RespondToFollow”/>RespondToFollow</a>
+# **RespondToFollow**:
 |Use Case Name       |RespondToFollow|
 |--------------------|----------------------------------|
 |Participating Actors|User, Requester|
@@ -232,7 +232,7 @@
 |5.2|Requester receives a declined notification|
 |5.3|User selects an option but does not have internet connection. Prompt user to regain internet connection.|
 
-## <a name=“ViewMyMoodEvents”/>ViewMyMoodEvents</a>
+# **ViewMyMoodEvents**:
 |Use Case Name       |ViewMyMoodEvents|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -252,7 +252,7 @@
 |3|If user is offline, prompt tells user that they are offline.|
 |3.1|Do not change displayed list until user regains internet connection|
 
-## <a name=“ViewMyFollowedEvents”/>ViewMyFollowedEvents</a>
+# **ViewMyFollowedEvents**:
 |Use Case Name       |ViewMyFollowedEvents|
 |--------------------|----------------------------------|
 |Participating Actors|User|
@@ -272,7 +272,7 @@
 |3|If user is offline, prompt tells user that they are offline.|
 |3.1|Do not change displayed list until user regains internet connection|
 
-## <a name=“ViewMap”/>ViewMap</a>
+# **ViewMap**:
 |Use Case Name       |ViewMap|
 |--------------------|----------------------------------|
 |Participating Actors|User|
