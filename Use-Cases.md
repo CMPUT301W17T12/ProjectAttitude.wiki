@@ -1,19 +1,19 @@
 #[Use Cases](#accountsetup)
-[AccountSetup](#accountsetup)  
-[Login](#login)  
-[CreateMoodEvent](#createmoodevent)  
-[ViewMoodEvent](#viewmoodmvent)  
-[EditMoodEvent](#editmoodevent)  
-[DeleteMoodEvent](#deletedoodevent)  
-[FilterMoods](#filtermoods)  
-[RequestUserFollow](#requestuserfollow)  
-[RespondToFollow](#respondtofollow)  
-[ViewMyMoodEvents](#viewmymoodevents)  
-[ViewMyFollowedEvents](#viewmyfollowedevents)  
-[ViewMap](#viewmap)  
+* [AccountSetup](#accountsetup)  
+* [Login](#login)  
+* [CreateMoodEvent](#createmoodevent)  
+* [ViewMoodEvent](#viewmoodmvent)  
+* [EditMoodEvent](#editmoodevent)  
+* [DeleteMoodEvent](#deletedoodevent)  
+* [FilterMoods](#filtermoods)  
+* [RequestUserFollow](#requestuserfollow)  
+* [RespondToFollow](#respondtofollow)  
+* [ViewMyMoodEvents](#viewmymoodevents)  
+* [ViewMyFollowedEvents](#viewmyfollowedevents)  
+* [ViewMap](#viewmap)  
 
 
-##AccountSetup<a name=“account_setup”/></a>:
+##**AccountSetup**:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
