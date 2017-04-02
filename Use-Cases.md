@@ -108,7 +108,6 @@
 |4|User moves out of the view mood event screen to another screen.|
 
 # **EditMoodEvent**:
-
 |Use Case Name       |EditMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's followers|
@@ -136,7 +135,6 @@
 |0|If the back option is selected, user is moved back to the main screen and no edits are saved.|
 
 # **DeleteMoodEvent**:
-
 |Use Case Name       |DeleteMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's followers|
