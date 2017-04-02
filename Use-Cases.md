@@ -1,4 +1,4 @@
-#[Use Cases](#accountsetup)
+#Use Cases
 * [AccountSetup](#accountsetup)  
 * [Login](#login)  
 * [CreateMoodEvent](#createmoodevent)  
@@ -13,7 +13,7 @@
 * [ViewMap](#viewmap)  
 
 
-##**AccountSetup**:
+#**AccountSetup**:
 |Use Case Name       |AccountSetup|
 |--------------------|----------------------------------|
 |Participating Actors|User|
