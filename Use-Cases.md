@@ -5,13 +5,18 @@
 * [ViewMoodEvent](#viewmoodevent)  
 * [EditMoodEvent](#editmoodevent)  
 * [DeleteMoodEvent](#deletemoodevent)  
-* [FilterMoods](#filtermoods)  
-* [RequestUserFollow](#requestuserfollow)  
-* [RespondToFollow](#respondtofollow)  
+* [SortMoods](#sortmoods) - TODO
+* [FilterMoods](#filtermoods)
+* [FilterFollowedMoods](#filterfollowedmoods) - TODO
+* [RequestUserFollow](#requestuserfollow)   - TODO
+* [RespondToFollow](#respondtofollow)  - TODO
 * [ViewMyMoodEvents](#viewmymoodevents)  
 * [ViewMyFollowedEvents](#viewmyfollowedevents)  
-* [ViewMap](#viewmap)  
-
+* [ViewMap](#viewmap) - TODO
+* [ViewNearbyMoods)(#viewnearbymoods) - TODO
+* [ViewMapMoods] (#viewmapmoods) - TODO
+* [ViewProfile] (#viewprofile) - TODO
+* [TweetMood] (#tweetmood) - TODO
 
 # **AccountSetup**:
 |Use Case Name       |AccountSetup|
