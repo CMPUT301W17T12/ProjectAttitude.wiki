@@ -13,7 +13,7 @@
 * [ViewMyMoodEvents](#viewmymoodevents)  
 * [ViewMyFollowedEvents](#viewmyfollowedevents)  
 * [ViewMap](#viewmap)
-* [ViewNearbyMoods)(#viewnearbymoods)
+* [ViewNearbyMoods](#viewnearbymoods)
 * [ViewMapMoods](#viewmapmoods)
 * [ViewProfile](#viewprofile)
 * [TweetMood](#tweetmood)
