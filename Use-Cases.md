@@ -14,9 +14,9 @@
 * [ViewMyFollowedEvents](#viewmyfollowedevents)  
 * [ViewMap](#viewmap)
 * [ViewNearbyMoods)(#viewnearbymoods)
-* [ViewMapMoods] (#viewmapmoods)
-* [ViewProfile] (#viewprofile)
-* [TweetMood] (#tweetmood)
+* [ViewMapMoods](#viewmapmoods)
+* [ViewProfile](#viewprofile)
+* [TweetMood](#tweetmood)
 
 # **AccountSetup**:
 |Use Case Name       |AccountSetup|
