@@ -213,55 +213,53 @@
 |8.1|Selecting another filter by emotion option will remove the current emotion filter and replace it with the new option.|
 |10|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark beside the filter has disappeared afterwards.|
 |10.1|To remove only this filter, the cross button beside the search button can be pressed.|
+|11|If main list is displaying user's moods, those will be moods that are filtered. Vice versa for if the main list is displaying followed users' moods.
 
 # **RequestUserFollow**:
 |Use Case Name       |RequestUserFollow|
 |--------------------|----------------------------------|
 |Participating Actors|User, Another user|
 |Goal                |Send a follow request from one user and have the other receive it.|
-|Trigger             |In map screen.|
-|Preconditions       |Account created, profile with friend's username exists.|
+|Trigger             |In user's own profile page.|
+|Preconditions       |Account created, another user with an unique username exists.|
 |Postconditions      |The other user receives the user's follow request.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|While user is in map screen, the user can click on any pin to access the mood event.|
-|2|User taps on a mood event. They are moved into a view mood screen.|
-|3|User may view the mood event's creator profile from a 'profile' option.|
-|4|After user is moved into the profile screen, they may send a follow request by selecting the 'follow' option.|
-|5|User receives a message saying the request was successfully sent.|
+|1|While user is in the profile screen, they can enter into an input field.|
+|2|User enters a username into input field.|
+|3|User presses on add user button.|
+|4|Upon success, User receives a message saying the request was successfully sent.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If user is not currently online, user receives a message that says "profile failed to show."|
-|5|If user is not currently online, user receives a message that says "request failed to send."|
+|3.1|If user is not currently online, user receives a message that says "request failed to send."|
+|3.2|If there is no user with the username in the input field, user receives a message that says "invalid user."|
+|3.3|If user tries to add themselves, user receives a message that says "You cannot ever be friends with yourself. Ever."|
+|3.4|If user tries to request to the same user twice, user receives a message that says "request already exists."|
 
 # **RespondToFollow**:
 |Use Case Name       |RespondToFollow|
 |--------------------|----------------------------------|
 |Participating Actors|User, Requester|
 |Goal                |User accepts (responds to) follow request.|
-|Trigger             |User receives an alert/notification that they received a follow request from another user.|
+|Trigger             |User is in main screen.|
 |Preconditions       |Account created, follow request exists.|
-|Postconditions      |Follow request disappears and a new follower is added.|
+|Postconditions      |Follow request disappears and a new follower is added to user's followed list.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|User sees that they have a follower request through a UI change.|
-|2|User selects the follower option from the main screen and is moved into the follower menu.|
-|3|User taps on the requests option.|
-|4|Screen displays all follow requests sent to user's account. Each request is adorned with an accept and decline option.|
-|5|User selects accept option.|
-|6|Request disappears.|
-|7|Requester receives the user's most recent mood events.|
+|1|User presses on the floating action menu.|
+|2|From this menu, user presses on the notification option.|
+|3|Screen displays all follow requests sent to user's account. Each request is adorned with an accept and decline option.|
+|4|User selects accept option for one of the follow requests.|
+|5|Request disappears, and the original requester gets added to user's followed list on their profile.|
+|6|Requesting user will now receive the user's most recent mood event.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|4|If user has received more than one request from the same user, only one request is shown.|
-|5|User selects decline option.|
-|5.1|The request disappears from user's screen.|
-|5.2|Requester receives a declined notification|
-|5.3|User selects an option but does not have internet connection. Prompt user to regain internet connection.|
+|5.0|User selects decline option. The request disappears from user's screen.|
+|5.1|User selects an option but does not have internet connection. Prompt user to regain internet connection. Request is not removed.|
 
 # **ViewMyMoodEvents**:
 |Use Case Name       |ViewMyMoodEvents|
@@ -275,13 +273,12 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User is currently displaying mood following list.|
-|2|User selects the "change view" option.|
+|2|User selects the "change view" option in main activity.|
 |3|User's displayed list changes to their own mood history.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If user is offline, prompt tells user that they are offline.|
-|3.1|Do not change displayed list until user regains internet connection|
+|3|Any sorting/filtering active is now applied to their own moods (in a list).|
 
 # **ViewMyFollowedEvents**:
 |Use Case Name       |ViewMyFollowedEvents|
@@ -300,27 +297,28 @@
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If user is offline, prompt tells user that they are offline.|
-|3.1|Do not change displayed list until user regains internet connection|
+|3|Any sorting/filtering active is now applied to the followed moods (in a list).|
+|3.1|If online connectivity is available, followed lists are updated.|
 
 # **ViewMap**:
 |Use Case Name       |ViewMap|
 |--------------------|----------------------------------|
 |Participating Actors|User|
 |Goal                |Allow user to view map based on filter settings and/or own mood history or following mood list.|
-|Trigger             |'Map' option is selected.|
+|Trigger             |User is in main activity.|
 |Preconditions       |Account created, mood events with attached map location exist in list.|
 |Postconditions      |None.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|User presses 'map' option from main screen.|
-|2|User is shown a map that displays mood event's location. A pin with a bubble on top points to the mood event's location, and the bubble is colored based on which emotion it is.|
-|3|User may filter map by a 5km distance from current location by selecting a filter option on the side.|
-|4|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
+|1|User presses on floating action menu, then user presses 'map' option in the menu.|
+|2|User is shown a map that centers on user's current location.|
+|3|Any mood event with a location is displayed on the map by an emoticon symbolizing which emotion state the mood is in.|
+|4|User presses on a mood event. The creator of the mood event and its emotion state is displayed in a popup bubble.|
+|5|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|1|User has no internet connection.|
+|1|User has no internet connection or current location.|
 |1.1|If user does not have internet connection, warn user that they have no internet.|\
-|1.2|Do not move to map screen until condition satisfied.|
+|1.2|If user has no current location, center view on the middle of the planet.|
