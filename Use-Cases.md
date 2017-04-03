@@ -382,12 +382,13 @@
 |---|--------------------------------|
 |1|User presses on the floating action menu.|
 |2|Within the menu, user selects the profile option.|
-|3|Within profile, user may see their profile picture, their unique username, their most recent mood, users they're following, and users that follow them.|
+|3|User is taken to profile screen. Within profile, user may see their profile picture, their unique username, their most recent mood, users they're following, and users that follow them.|
 |4|User taps on the profile picture. They are brought to their picture gallery to change their profile picture.|
 |5|User may return to the main activity by pressing the back button. Their new profile picture will be saved.|
 
 |   |Exceptions:|
 |---|--------------------------------|
+|2|If user does not have online connectivity, message will prompt them for internet connection. Do not move to profile screen until connectivity is regained.|
 |4|If app does not have photo permissions, user is prompted with a request for photo permission.|
 |4.1|If accepts, user can add photo from their gallery.|
 |4.2|If denied, user cannot change their profile picture.|
