@@ -30,16 +30,13 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User starts program for the first time.|
-|2|User is greeted with a login page and a text field. User selects the 'new user' button.|
+|2|User is greeted with a login page and a text field.|
 |3|User puts in a unique username into given text field.|
 |4|Upon selecting the 'finish' option, profile is created and user is moved into the main screen.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|Username is not unique|
-|3.1|If phone was used to originally create the username, allow entry.|
-|3.2|If phone was not used to originally create the username, prompt user to use another username.|
-|4|If user is offline during account setup, they will be prompted to go online to complete setup.|
+|4|If user is offline during account setup, a prompt will appear saying that they must have connectivity to connect.|
 
 # **Login**:
 |Use Case Name       |Login|
@@ -53,47 +50,47 @@
 |   |Basic Flow:|
 |---|--------------------------------|
 |1|User starts program.|
-|2|User is greeted with a login page and a text field. User enters their username into the text field.|
-|3|Upon selecting the 'login' option and correct username, user is moved into the main screen.|
+|2|User is greeted with a login page and a text field. |
+|3|User enters their username into the text field that they have entered at least once before.|
+|4|Upon selecting the 'login' option and correct username, user is moved into the main screen.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|Username is not correct and/or not connected to internet.|
-|3.1|If user is incorrect, tell user that their username was incorrect.|
-|3.2|If user is not connected to the internet, prompt user to connect to internet.|
-|3.3|For both cases, do not move to the main screen until both requirements are satisfied.|
+|4|Username is not connected to internet.|
+|4.1|If user is not connected to the internet, prompt user to connect to internet.|
 
 # **CreateMoodEvent**:
 |Use Case Name       |CreateMoodEvent|
 |--------------------|----------------------------------|
 |Participating Actors|User, User's follower(s)|
-|Goal                |Write mood event to database and local mood history.|
-|Trigger             |Add option is selected from the main screen.|
+|Goal                |Post a new mood event to database and local mood history.|
+|Trigger             |User is in main activity.|
 |Preconditions       |Has an account|
 |Postconditions      |Mood event is stored in database and displayed in user's main screen.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|User enters activity screen where many input fields are displayed.|
-|2|User fills in the date/time; date is default to current date|
-|3|User chooses a emotion in the emotional state field.|
-|4|User (optionally) writes a trigger in the trigger field.|
-|5|User (optionally) chooses a situation in the social situation field.|
-|6|User (optionally) writes or attaches photo as a reason in the reason field.|
-|7|User (optionally) attaches their current location by clicking on a checkbox.|
-|8|User selects the 'create' option.|
-|9|User is moved back to the main screen where the event can now be seen.|
-|10|User's followers (if any) can now view the mood event on their devices.|
+|1|User opens floating action menu and presses on add button.|
+|2|User enters activity screen where many input fields are displayed.|
+|3|User fills in the date; date is default to current date|
+|4|User chooses a emotion in the emotional state field.|
+|5|User (optionally) writes a trigger in the trigger field.|
+|6|User (optionally) chooses a situation in the social situation field.|
+|7|User (optionally) attaches a photo.|
+|8|User (optionally) attaches their current location by pressing on a checkbox.|
+|9|User selects the 'create' option.|
+|10|User is moved back to the main screen where the event can now be seen.|
+|11|User's followers (if any) can now view the mood event on their devices.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
-|6|User's photo size exceeds the limit. Prompt user to decrease their photo size and do not attach to mood.|
-|7|User must be connected to internet to attach map. Prompt user if they try to do so without internet connection.|
-|8|If one of the required fields are empty, prompt user to go back and fix them. Do not move to step 9.|
-|9|User is offline when 'create' option is selected.|
-|9.1|Screen will display a symbol symbolising "offline change" on the mood event.|
-|9.2|When user gets an internet connection, symbol will disappear once mood has been successfully saved in a database.|
+|4|User did not specify an emotion. Alerts the user to the missing field instead of creating event.|
+|7|User's photo size exceeds the limit. User's photo will be compressed to lower quality image.|
+|8|User must be connected to internet to attach map. Prompt user if they try to do so without internet connection.|
+|9|If emotion field is empty, prompt user to enter an emotion. Do not move to step 10.|
+|10|User is offline when 'create' option is selected.|
+|10.1|User's main activity will still show the mood.|
+|10.2|When user obtains internet connectivity, mood will automatically be uploaded to the database.|
 
 # **ViewMoodEvent**:
 |Use Case Name       |ViewMoodEvent|
@@ -107,7 +104,7 @@
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|Mood event is viewed by either tapping on it in the list or selecting the 'view' option from holding down the mood event.|
+|1|Mood event is tapped on while it's the main activity list.|
 |2|User can view the mood event's details including time, emotional state, etc.|
 |3|After the user is finished viewing the mood event, the edit/view/back button is selected.|
 |4|User moves out of the view mood event screen to another screen.|
@@ -117,13 +114,13 @@
 |--------------------|----------------------------------|
 |Participating Actors|User, User's followers|
 |Goal                |Edits a mood event and updates the database accordingly.|
-|Trigger             |Mood Event's edit option is selected.|
+|Trigger             |User is viewing main activity.|
 |Preconditions       |Account created and mood event already exists.|
 |Postconditions      |Mood event is changed locally and in the database.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|User enters a screen to edit the mood event by either by tapping an edit option while viewing the mood event or selecting the edit option after holding down the mood event.|
+|1|User enters a screen to edit the mood event by selecting the edit option after holding down the mood event.|
 |2|User can edit or add details to mood event via input fields. Refer to CreateMoodEvent use case for more details.|
 |3|User selects the 'finish' option after they are finished with their edits.|
 |4|User is sent back to the main display with the mood event edited.|
@@ -132,11 +129,11 @@
 |   |Exceptions:|
 |---|--------------------------------|
 |2|User adds photo over size limit or adds location without internet connection.|
-|2.1|User attaches photo that exceeds size limit. Warn user and do not change/edit photo.|
-|2.2|User tries to set mood location without internet connection. Warn user and do not edit mood's location.|
+|2.1|User attaches photo that exceeds size limit. Image is compressed to a lower image quality.|
+|2.2|User tries to set mood location without location connectivity. Location is unchanged.|
 |3|If emotion field is empty, alert the user and do not go to step 4.|
-|4|If user is offline, a symbol symbolizing that it's an offline change will appear on the edited mood event.|
-|4.1|Once user regains internet connection, the symbol will disappear.|
+|4|If user is offline, the mood event will still appear locally on the user's screen.|
+|4.1|Once user regains internet connection, the database will be updated with the corresponding mood changes.|
 |0|If the back option is selected, user is moved back to the main screen and no edits are saved.|
 
 # **DeleteMoodEvent**:
@@ -144,47 +141,78 @@
 |--------------------|----------------------------------|
 |Participating Actors|User, User's followers|
 |Goal                |Deletes the mood event on the database.|
-|Trigger             |Delete option is selected on mood event.|
+|Trigger             |User is in main activity.|
 |Preconditions       |Account created, mood exists.|
 |Postconditions      |Mood event is deleted from existence.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|Delete option is selected either by holding down the mood event and tapping its corresponding button or tapping the delete option while viewing the mood event.|
-|2|A prompt is given to the user asking if they are sure they want to delete the mood event.|
-|3|If the yes option is selected, mood event is deleted on user's mood history.|
-|4|User's followers (if any) lose the mood event from their mood history.|
+|1|Delete option is selected by holding down the mood event and tapping the delete button in context menu.|
+|2|mood event is deleted on user's mood history.|
+|3|User's followers (if any) lose the mood event from their mood history.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3.0|If the no option is selected, prompt disappears.|
-|3.1|If yes option is selected while offline, a symbol symbolising that the deletion was an offline change will display on the mood event instead of being deleted on the user's mood history.|
-|3.2|Once user regains connectivity, mood event will disappear from mood history as intended to after deletion in database is successful.|
+|2.0|User is offline while deleting mood event.|
+|2.1|Mood will be deleted locally.|
+|2.2|Once user regains connectivity, mood event will be removed in database as well.|
+
+# **SortMoods**:
+|Use Case Name       |SortMoods|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Sort the mood event list based on options that the user chose.|
+|Trigger             |User is in the main activity.|
+|Preconditions       |Account created.|
+|Postconditions      |Mood event list is sorted appropriately.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|Sort/filter button is selected on main screen.|
+|2|A popup menu appears.|
+|3|Amongst other options, there are two menu items that correspond to sorting moods in reverse chronological order based on time and one in chronological order based on time.|
+|4|User presses on the reverse chronological order option (Sort).|
+|5|Moods in the main list are sorted in reverse chronological order based on its date.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|4|User presses on the chronological order option (Reverse Sort).|
+|4.1|Moods in the main list are sorted in chronological order based on its date.|
+|5|If moods in the main list are displaying user's moods, those moods will be the ones sorted and displayed. Vice versa if moods in the main list are displaying followed moods.|
 
 # **FilterMoods**:
 |Use Case Name       |FilterMoods|
 |--------------------|----------------------------------|
 |Participating Actors|User|
 |Goal                |Filter the mood event list based on options that the user chose.|
-|Trigger             |Sort option is selected.|
+|Trigger             |User is in main activity.|
 |Preconditions       |Account created.|
 |Postconditions      |Mood event list is filtered appropriately.|
 
 |   |Basic Flow:|
 |---|--------------------------------|
-|1|Sort option is selected via button on main screen.|
+|1|Sort/filter option is selected via button on main screen.|
 |2|A menu is displayed to user showing several options.|
-|3|User can filter by only mood events from recent week by selecting the appropriate option. User can verify if filter is on by a floating checkmark.|
-|4|User can filter by only mood events with a particular emotional state by choosing an emotion in a field. User can verify if filter is on by a floating checkmark.|
-|5|User can filter by only mood events whose reason why contains a word inputted by the user by selecting the option.|
-|6|A prompt is given to the user with an input field after option is selected. User types in words to filter.|
-|7|After user is finished with the filter prompt, list is filtered according to applied filter(s).|
+|3|User presses on the filter by time option.|
+|4|Another popup menu displays options for filtering by day, week, month, and year.|
+|5|User taps on the day option. In the main list, only moods that have dates within 24 hours of the current time are displayed.|
+|6|User presses on sort/filter option again. User selects the filter by emotion option.|
+|7|Another popup menu displays options for filtering by any emotion (e.g. anger, confusion, etc.)|
+|8|User taps on the anger option. In the main list, only moods that have the emotion state 'Anger'.
+|9|User types in a word in the trigger search bar. User presses the search button.|
+|10|The main list only displays moods that have contain the word in the search bar within their trigger field.|
+|11|After all that filtering, the main list only displays moods with the following conditions: dates within 24 hours of the current time, the angry emotion state, includes word from search bar in their trigger field.
+|12|User presses on sort/filter option again. User selects the clear filter option.|
+|13|All moods are displayed again since every filter has been removed.|
 
 |   |Exceptions:|
 |---|--------------------------------|
-|3|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark has disappeared afterwards.|
-|4|If filter is already applied, selecting the same filter will remove the filter just like in exception 3.|
-|5|If filter is already applied, simply removing the words in the input field will remove the filter.|
+|5|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark beside the filter has disappeared afterwards.|
+|5.1|Selecting another filter by time option will remove the current time filter and replace it with the new option.|
+|8|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark beside the filter has disappeared afterwards.|
+|8.1|Selecting another filter by emotion option will remove the current emotion filter and replace it with the new option.|
+|10|If filter is already applied, selecting the same filter will remove the filter. User can verify by seeing that the floating checkmark beside the filter has disappeared afterwards.|
+|10.1|To remove only this filter, the cross button beside the search button can be pressed.|
 
 # **RequestUserFollow**:
 |Use Case Name       |RequestUserFollow|
