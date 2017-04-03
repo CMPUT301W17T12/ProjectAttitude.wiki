@@ -315,10 +315,100 @@
 |2|User is shown a map that centers on user's current location.|
 |3|Any mood event with a location is displayed on the map by an emoticon symbolizing which emotion state the mood is in.|
 |4|User presses on a mood event. The creator of the mood event and its emotion state is displayed in a popup bubble.|
+|6|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|1|User has no internet connection or current location.|
+|1.1|If user does not have internet connection, warn user that they have no internet.|
+|1.2|If user has no current location, center view on the middle of the planet.|
+|3|If filters are on in the main activity screen, only moods that satisfy the conditions of the filters will be displayed (on top of having a location saved).|
+|3.1|If viewing own moods in main activity, only moods displayed will be user's own moods. Vice versa for viewing followed moods in main activity.|
+
+# **ViewNearbyMoods**:
+|Use Case Name       |ViewNearbyMoods|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Allow user to view moods in a 5km distance within user on a map.|
+|Trigger             |User is in main activity.|
+|Preconditions       |Account created, mood events with attached map location within 5 km distance to user exist in database.|
+|Postconditions      |None.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User presses on floating action menu, then user presses 'map' option in the menu.|
+|2|User is shown a map that centers on user's current location.|
+|3|Any mood event with a location within 5km of the user currently is displayed on the map by an emoticon symbolizing which emotion state the mood is in.|
+|4|User presses on a mood event. The creator of the mood event and its emotion state is displayed in a popup bubble.|
 |5|After the user is finished viewing the map, the user returns to the main screen by using the back button.|
 
 |   |Exceptions:|
 |---|--------------------------------|
 |1|User has no internet connection or current location.|
-|1.1|If user does not have internet connection, warn user that they have no internet.|\
-|1.2|If user has no current location, center view on the middle of the planet.|
+|1.1|If user does not have internet connection, warn user that they have no internet.|
+|1.2|User cannot move to map screen until they regain internet connection.|
+|1.3|If user has no current location, center view on the middle of the planet.|
+
+# **ViewMapMoods**:
+|Use Case Name       |ViewMapMoods|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Allow user to view moods in detail on the map.|
+|Trigger             |User is in one of the map screens.|
+|Preconditions       |Account created, mood events with attached map location exist.|
+|Postconditions      |None.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User presses on a mood event. The creator of the mood event and its emotion state is displayed in a popup bubble.|
+|2|User presses on the popup bubble.|
+|3|User is lead to a screen that displays all of the mood's details. User may also press the view profile button to view the creator's profile.|
+|4|After the user is finished viewing the mood, the user returns to the map screen by using the back button.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|3|User has no internet connection. User may not view another user's profile until they regain internet connection.|
+
+# **ViewProfile**:
+|Use Case Name       |ViewProfile|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Allow user to view their own profile.|
+|Trigger             |User is in main activity.|
+|Preconditions       |Account created.|
+|Postconditions      |None.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User presses on the floating action menu.|
+|2|Within the menu, user selects the profile option.|
+|3|Within profile, user may see their profile picture, their unique username, their most recent mood, users they're following, and users that follow them.|
+|4|User taps on the profile picture. They are brought to their picture gallery to change their profile picture.|
+|5|User may return to the main activity by pressing the back button. Their new profile picture will be saved.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|4|If app does not have photo permissions, user is prompted with a request for photo permission.|
+|4.1|If accepts, user can add photo from their gallery.|
+|4.2|If denied, user cannot change their profile picture.|
+
+# **TweetMood**:
+|Use Case Name       |TweetMood|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Allow user to tweet their moods on twitter.|
+|Trigger             |User is in main activity.|
+|Preconditions       |Account created, user has created a mood event.|
+|Postconditions      |Tweet is created and shown in twitter.|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|User holds their finger on a mood event. A context menu appears.|
+|2|Within context menu, user presses on the "tweet mood" option.|
+|3|User is lead to twitter which has already entered the details of the mood.|
+|4|After user has selected the 'post' button, user is brought back to main activity.|
+|5|On twitter, user's twitter followers can see this tweet.|
+
+|   |Exceptions:|
+|---|--------------------------------|
+|2|User has no internet connection. User may not access twitter until internet connectivity is regained.|
